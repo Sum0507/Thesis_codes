@@ -1,0 +1,11 @@
+feature,single_feature_auc,direction,human_mean,ai_mean
+bangla_digits,0.887,AI lower,15.96,0.95
+danda,0.817,AI lower,19.41,10.22
+words,0.758,AI lower,264.77,170.69
+period,0.643,AI lower,1.18,0.06
+quotes,0.607,AI lower,2.89,1.14
+comma,0.603,AI lower,9.79,6.86
+latin_chars,0.56,AI higher,1.44,4.02
+year_2024_26,0.521,AI higher,0.01,0.08
+arabic_digits,0.501,AI lower,0.12,0.01
+em_dash,0.5,AI lower,0.0,0.0

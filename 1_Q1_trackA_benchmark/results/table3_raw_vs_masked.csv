@@ -1,0 +1,16 @@
+model,lenmatch,masked,masked+lenmatch,raw
+Bangla-BERT (Sagor) (full),,,,0.956
+BanglaBERT (full),,0.987,,0.984
+BanglaBERT (full) @512,,,,0.964
+BanglaBERT (lora),,0.986,,0.987
+DistilBERT (full),,0.936,,0.943
+DistilBERT (lora),,0.933,,0.923
+IndicBERT v2 (full),,,,0.981
+LR+TF-IDF,0.913,0.934,0.914,0.932
+MuRIL (full),,,,0.985
+NB+TF-IDF,,0.931,,0.945
+RF+TF-IDF,,0.974,,0.972
+SVM+TF-IDF,,0.959,,0.958
+XLM-RoBERTa (full),,0.98,,0.982
+XLM-RoBERTa (full) @512,,,,0.967
+XLM-RoBERTa (lora),,0.976,,0.976

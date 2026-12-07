@@ -1,0 +1,5 @@
+RAiDAR (rewriting) result re-checked on v4 (2026-12-07):
+- Reproduced from gemini_scores_folds.csv (teammate Phase 3, v3 data, 1,000 texts): AUC word .553, char .523, grapheme .521.
+- 969 of the 1,000 texts are still in v4 (char-trigram TF-IDF cosine >= .9, same label; 835 >= .98).
+- On those 969: AUC word .560, char .524, grapheme .523. Per fold (word): Gemini .795, ChatGPT .571, DeepSeek .532, Grok-4 Fast .410, Others .517.
+=> Same conclusion on v4 texts: rewriting distance works only on the Gemini fold.

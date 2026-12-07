@@ -1,0 +1,16 @@
+False-alarm analysis + middle model (char-CNN, all 5 folds x 3 seeds, 2026-12-06)
+Middle model = average of plain and hard-case CNN scores (no new training).
+
+Paraphrase set           macro-F1  AUC    AI caught  false alarms  caught@5%FPR
+plain CNN                0.541     0.596  0.401      0.274         0.108
+middle (average)         0.596     0.667  0.526      0.317         0.148
+CNN + hard cases         0.639     0.705  0.752      0.470         0.208
+Unseen-AI test (normal)
+plain CNN                0.955     0.995  0.923      0.012
+middle (average)         0.969     0.997  0.946      0.008
+CNN + hard cases         0.961     0.995  0.938      0.017
+
+False alarms on paraphrase-set human originals by length (896 humans, 90% under 100 words):
+<100 words   plain 0.287  hard 0.494
+100-200      plain 0.161  hard 0.258
+By category (n>=20): most flagged = feature/opinion style (career education .78, lifestyle .72, tech .65, opinion .60, education .57, travel .52); hard news less.

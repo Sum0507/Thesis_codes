@@ -1,0 +1,31 @@
+[cnn 0m] BUET normalizer applied
+[cnn 0m] Gemini       train 6673 val 741 test 3000 same as Track A
+[cnn 0m] ChatGPT      train 8989 val 997 test 2192 same as Track A
+[cnn 0m] DeepSeek     train 10088 val 1120 test 972 same as Track A
+[cnn 0m] Grok-4 Fast  train 10551 val 1171 test 458 same as Track A
+[cnn 0m] Others       train 10333 val 1147 test 700 same as Track A
+[cnn 0m] hard-case pairs mapped to v4: 2570 {'banglat5_para': 988, 'backtranslation': 983, 'gemini_para': 599}
+[cnn 6m] Char-CNN from scratch (1 MB) seed 42 Gemini: test macro-F1 0.939 AUC 0.992 | paraphrase macro-F1 0.522 AI caught 0.375
+[cnn 0m] BUET normalizer applied
+[cnn 0m] Gemini       train 6673 val 741 test 3000 same as Track A
+[cnn 0m] ChatGPT      train 8989 val 997 test 2192 same as Track A
+[cnn 0m] DeepSeek     train 10088 val 1120 test 972 same as Track A
+[cnn 0m] Grok-4 Fast  train 10551 val 1171 test 458 same as Track A
+[cnn 0m] Others       train 10333 val 1147 test 700 same as Track A
+[cnn 1m] hard-case pairs mapped to v4: 2570 {'banglat5_para': 988, 'backtranslation': 983, 'gemini_para': 599}
+[cnn 1m] skip Char-CNN from scratch (1 MB) seed 42 Gemini (already done)
+[cnn 8m] Char-CNN from scratch (1 MB) seed 42 ChatGPT: test macro-F1 0.993 AUC 0.999 | paraphrase macro-F1 0.552 AI caught 0.422
+[cnn 15m] Char-CNN from scratch (1 MB) seed 42 DeepSeek: test macro-F1 0.818 AUC 0.983 | paraphrase macro-F1 0.488 AI caught 0.234
+[cnn 23m] Char-CNN from scratch (1 MB) seed 42 Grok-4 Fast: test macro-F1 0.991 AUC 0.997 | paraphrase macro-F1 0.590 AI caught 0.534
+[cnn 31m] Char-CNN from scratch (1 MB) seed 42 Others: test macro-F1 0.973 AUC 0.999 | paraphrase macro-F1 0.524 AI caught 0.305
+[cnn 31m]   Gemini: + 1087 hard-case pairs
+[cnn 39m] Char-CNN from scratch + hard cases seed 42 Gemini: test macro-F1 0.931 AUC 0.990 | paraphrase macro-F1 0.656 AI caught 0.737
+[cnn 39m]   ChatGPT: + 1586 hard-case pairs
+[cnn 49m] Char-CNN from scratch + hard cases seed 42 ChatGPT: test macro-F1 0.978 AUC 0.997 | paraphrase macro-F1 0.626 AI caught 0.667
+[cnn 49m]   DeepSeek: + 1806 hard-case pairs
+[cnn 59m] Char-CNN from scratch + hard cases seed 42 DeepSeek: test macro-F1 0.947 AUC 0.996 | paraphrase macro-F1 0.633 AI caught 0.673
+[cnn 59m]   Grok-4 Fast: + 1916 hard-case pairs
+[cnn 70m] Char-CNN from scratch + hard cases seed 42 Grok-4 Fast: test macro-F1 0.987 AUC 0.999 | paraphrase macro-F1 0.646 AI caught 0.813
+[cnn 70m]   Others: + 1851 hard-case pairs
+[cnn 80m] Char-CNN from scratch + hard cases seed 42 Others: test macro-F1 0.951 AUC 0.995 | paraphrase macro-F1 0.628 AI caught 0.775
+[cnn 80m] DONE

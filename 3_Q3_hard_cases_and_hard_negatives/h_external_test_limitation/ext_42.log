@@ -1,0 +1,13 @@
+[ext 0m] BUET normalizer applied
+[ext 0m] Gemini       train 6673 val 741 test 3000 same as Track A
+[ext 0m] ChatGPT      train 8989 val 997 test 2192 same as Track A
+[ext 0m] DeepSeek     train 10088 val 1120 test 972 same as Track A
+[ext 0m] Grok-4 Fast  train 10551 val 1171 test 458 same as Track A
+[ext 0m] Others       train 10333 val 1147 test 700 same as Track A
+[ext 1m] hard-case pairs mapped to v4: 2570 {'banglat5_para': 988, 'backtranslation': 983, 'gemini_para': 599}
+[ext 1m] external set: 4008 texts; 0 texts are near-copies of our data -> 0 pairs dropped
+[ext 1m] kept 4008 {'Human': 2004, 'DeepSeek': 805, 'ChatGPT': 548, 'Gemini': 343, 'Claude': 308}
+[ext 1m] train 10962, val 1218, hard-case pairs 2021, seed 42
+[ext 28m] cnn_plain: external macro-F1 0.560 AUC 0.606 AI caught 0.413 false alarms 0.271
+[ext 90m] cnn_hard: external macro-F1 0.539 AUC 0.597 AI caught 0.781 false alarms 0.659
+[ext 90m] DONE

@@ -1,0 +1,84 @@
+[bert 0m] BUET normalizer applied
+[bert 1m] Gemini       train 6673 val 741 test 3000 same as Track A
+[bert 1m] ChatGPT      train 8989 val 997 test 2192 same as Track A
+[bert 1m] DeepSeek     train 10088 val 1120 test 972 same as Track A
+[bert 1m] Grok-4 Fast  train 10551 val 1171 test 458 same as Track A
+[bert 1m] Others       train 10333 val 1147 test 700 same as Track A
+[bert 1m] hard-case pairs mapped to v4: 2570 {'banglat5_para': 988, 'backtranslation': 983, 'gemini_para': 599}
+[bert 1m]   Gemini: + 1087 hard-case pairs
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 7877.64it/s]
+[bert 7m] Proposed D (hard cases + contrastive) seed 44 Gemini: test macro-F1 0.919 AUC 0.990 | paraphrase macro-F1 0.738 AI caught 0.943
+[bert 7m] Proposed D (hard cases + contrastive) [kNN] seed 44 Gemini: test macro-F1 0.899 AUC 0.924 | paraphrase macro-F1 0.778 AI caught 0.922
+[bert 7m]   ChatGPT: + 1586 hard-case pairs
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 6636.61it/s]
+[bert 15m] Proposed D (hard cases + contrastive) seed 44 ChatGPT: test macro-F1 0.998 AUC 1.000 | paraphrase macro-F1 0.643 AI caught 0.804
+[bert 15m] Proposed D (hard cases + contrastive) [kNN] seed 44 ChatGPT: test macro-F1 0.998 AUC 0.999 | paraphrase macro-F1 0.614 AI caught 0.690
+[bert 15m]   DeepSeek: + 1806 hard-case pairs
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 8069.04it/s]
+[bert 24m] Proposed D (hard cases + contrastive) seed 44 DeepSeek: test macro-F1 0.995 AUC 1.000 | paraphrase macro-F1 0.673 AI caught 0.859
+[bert 24m] Proposed D (hard cases + contrastive) [kNN] seed 44 DeepSeek: test macro-F1 0.991 AUC 0.995 | paraphrase macro-F1 0.658 AI caught 0.751
+[bert 24m]   Grok-4 Fast: + 1916 hard-case pairs
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 9072.20it/s]
+[bert 34m] Proposed D (hard cases + contrastive) seed 44 Grok-4 Fast: test macro-F1 0.998 AUC 1.000 | paraphrase macro-F1 0.657 AI caught 0.748
+[bert 34m] Proposed D (hard cases + contrastive) [kNN] seed 44 Grok-4 Fast: test macro-F1 0.998 AUC 0.998 | paraphrase macro-F1 0.632 AI caught 0.636
+[bert 34m]   Others: + 1851 hard-case pairs
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 13105.12it/s]
+[bert 43m] Proposed D (hard cases + contrastive) seed 44 Others: test macro-F1 0.999 AUC 0.999 | paraphrase macro-F1 0.686 AI caught 0.897
+[bert 43m] Proposed D (hard cases + contrastive) [kNN] seed 44 Others: test macro-F1 0.997 AUC 0.998 | paraphrase macro-F1 0.676 AI caught 0.770
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 9411.45it/s]
+[bert 48m] BanglaBERT mean-pool CE (our loop) seed 44 Gemini: test macro-F1 0.941 AUC 0.989 | paraphrase macro-F1 0.554 AI caught 0.498
+[bert 48m] BanglaBERT mean-pool CE (our loop) [kNN] seed 44 Gemini: test macro-F1 0.941 AUC 0.946 | paraphrase macro-F1 0.542 AI caught 0.458
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 10417.94it/s]
+[bert 54m] BanglaBERT mean-pool CE (our loop) seed 44 ChatGPT: test macro-F1 0.999 AUC 1.000 | paraphrase macro-F1 0.544 AI caught 0.425
+[bert 54m] BanglaBERT mean-pool CE (our loop) [kNN] seed 44 ChatGPT: test macro-F1 0.999 AUC 0.999 | paraphrase macro-F1 0.525 AI caught 0.373
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 9294.26it/s]
+[bert 61m] BanglaBERT mean-pool CE (our loop) seed 44 DeepSeek: test macro-F1 0.981 AUC 0.998 | paraphrase macro-F1 0.495 AI caught 0.374
+[bert 61m] BanglaBERT mean-pool CE (our loop) [kNN] seed 44 DeepSeek: test macro-F1 0.966 AUC 0.976 | paraphrase macro-F1 0.484 AI caught 0.317
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 8214.72it/s]
+[bert 68m] BanglaBERT mean-pool CE (our loop) seed 44 Grok-4 Fast: test macro-F1 0.996 AUC 1.000 | paraphrase macro-F1 0.516 AI caught 0.362
+[bert 68m] BanglaBERT mean-pool CE (our loop) [kNN] seed 44 Grok-4 Fast: test macro-F1 0.996 AUC 0.995 | paraphrase macro-F1 0.509 AI caught 0.324
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 8846.47it/s]
+[bert 75m] BanglaBERT mean-pool CE (our loop) seed 44 Others: test macro-F1 0.990 AUC 0.999 | paraphrase macro-F1 0.451 AI caught 0.224
+[bert 75m] BanglaBERT mean-pool CE (our loop) [kNN] seed 44 Others: test macro-F1 0.991 AUC 0.993 | paraphrase macro-F1 0.444 AI caught 0.210
+[bert 75m]   Gemini: + 1087 hard-case pairs
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 8829.17it/s]
+[bert 81m] BanglaBERT + hard cases seed 43 Gemini: test macro-F1 0.915 AUC 0.995 | paraphrase macro-F1 0.760 AI caught 0.936
+[bert 81m] BanglaBERT + hard cases [kNN] seed 43 Gemini: test macro-F1 0.907 AUC 0.917 | paraphrase macro-F1 0.786 AI caught 0.925
+[bert 81m]   ChatGPT: + 1586 hard-case pairs
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 10106.51it/s]
+[bert 89m] BanglaBERT + hard cases seed 43 ChatGPT: test macro-F1 1.000 AUC 1.000 | paraphrase macro-F1 0.778 AI caught 0.936
+[bert 89m] BanglaBERT + hard cases [kNN] seed 43 ChatGPT: test macro-F1 1.000 AUC 0.999 | paraphrase macro-F1 0.762 AI caught 0.947
+[bert 89m]   DeepSeek: + 1806 hard-case pairs
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 11023.36it/s]
+[bert 98m] BanglaBERT + hard cases seed 43 DeepSeek: test macro-F1 0.980 AUC 0.999 | paraphrase macro-F1 0.776 AI caught 0.940
+[bert 98m] BanglaBERT + hard cases [kNN] seed 43 DeepSeek: test macro-F1 0.979 AUC 0.987 | paraphrase macro-F1 0.771 AI caught 0.943
+[bert 98m]   Grok-4 Fast: + 1916 hard-case pairs
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 7647.11it/s]
+[bert 107m] BanglaBERT + hard cases seed 43 Grok-4 Fast: test macro-F1 0.998 AUC 0.999 | paraphrase macro-F1 0.763 AI caught 0.930
+[bert 107m] BanglaBERT + hard cases [kNN] seed 43 Grok-4 Fast: test macro-F1 0.998 AUC 0.996 | paraphrase macro-F1 0.728 AI caught 0.947
+[bert 107m]   Others: + 1851 hard-case pairs
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 10815.44it/s]
+[bert 116m] BanglaBERT + hard cases seed 43 Others: test macro-F1 0.997 AUC 0.999 | paraphrase macro-F1 0.794 AI caught 0.934
+[bert 116m] BanglaBERT + hard cases [kNN] seed 43 Others: test macro-F1 0.997 AUC 0.997 | paraphrase macro-F1 0.752 AI caught 0.943
+[bert 116m]   Gemini: + 1087 hard-case pairs
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 10434.12it/s]
+[bert 122m] BanglaBERT + hard cases seed 44 Gemini: test macro-F1 0.910 AUC 0.986 | paraphrase macro-F1 0.714 AI caught 0.928
+[bert 122m] BanglaBERT + hard cases [kNN] seed 44 Gemini: test macro-F1 0.902 AUC 0.919 | paraphrase macro-F1 0.738 AI caught 0.910
+[bert 122m]   ChatGPT: + 1586 hard-case pairs
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 11872.49it/s]
+[bert 130m] BanglaBERT + hard cases seed 44 ChatGPT: test macro-F1 0.999 AUC 1.000 | paraphrase macro-F1 0.681 AI caught 0.818
+[bert 130m] BanglaBERT + hard cases [kNN] seed 44 ChatGPT: test macro-F1 0.999 AUC 0.999 | paraphrase macro-F1 0.653 AI caught 0.790
+[bert 130m]   DeepSeek: + 1806 hard-case pairs
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 11788.98it/s]
+[bert 139m] BanglaBERT + hard cases seed 44 DeepSeek: test macro-F1 0.995 AUC 0.999 | paraphrase macro-F1 0.666 AI caught 0.809
+[bert 139m] BanglaBERT + hard cases [kNN] seed 44 DeepSeek: test macro-F1 0.993 AUC 0.995 | paraphrase macro-F1 0.610 AI caught 0.697
+[bert 139m]   Grok-4 Fast: + 1916 hard-case pairs
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 8911.64it/s]
+[bert 149m] BanglaBERT + hard cases seed 44 Grok-4 Fast: test macro-F1 0.998 AUC 0.999 | paraphrase macro-F1 0.643 AI caught 0.784
+[bert 149m] BanglaBERT + hard cases [kNN] seed 44 Grok-4 Fast: test macro-F1 0.998 AUC 0.998 | paraphrase macro-F1 0.610 AI caught 0.698
+[bert 149m]   Others: + 1851 hard-case pairs
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 11172.41it/s]
+[bert 158m] BanglaBERT + hard cases seed 44 Others: test macro-F1 0.997 AUC 1.000 | paraphrase macro-F1 0.653 AI caught 0.829
+[bert 158m] BanglaBERT + hard cases [kNN] seed 44 Others: test macro-F1 0.997 AUC 0.999 | paraphrase macro-F1 0.615 AI caught 0.709
+[bert 158m] DONE

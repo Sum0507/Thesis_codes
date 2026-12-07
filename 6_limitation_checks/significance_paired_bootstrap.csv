@@ -1,0 +1,46 @@
+compare,metric,diff,ci_lo,ci_hi,p,seeds
+BB A plain -> BB B +hard,F1,0.108,0.093,0.122,0.0005,3
+BB A plain -> BB B +hard,AUC,0.161,0.15,0.172,0.0005,3
+BB A plain -> BB B +hard,caught,0.331,0.31,0.351,0.0005,3
+BB A plain -> BB B +hard,FA,0.131,0.107,0.155,0.0005,3
+BB A plain -> BB B +hard,caught_at_5FA,0.225,0.163,0.276,0.0005,3
+BB B +hard -> BB D +hard+contrastive,F1,0.006,0.001,0.011,0.008,3
+BB B +hard -> BB D +hard+contrastive,AUC,-0.033,-0.038,-0.028,0.0005,3
+BB B +hard -> BB D +hard+contrastive,caught,-0.012,-0.018,-0.007,0.0005,3
+BB B +hard -> BB D +hard+contrastive,FA,-0.023,-0.032,-0.015,0.0005,3
+BB B +hard -> BB D +hard+contrastive,caught_at_5FA,-0.204,-0.235,-0.16,0.0005,3
+CNN plain -> CNN +hard,F1,0.098,0.083,0.112,0.0005,3
+CNN plain -> CNN +hard,AUC,0.109,0.097,0.12,0.0005,3
+CNN plain -> CNN +hard,caught,0.35,0.33,0.37,0.0005,3
+CNN plain -> CNN +hard,FA,0.196,0.176,0.215,0.0005,3
+CNN plain -> CNN +hard,caught_at_5FA,0.1,0.082,0.124,0.0005,3
+CNN +hard -> CNN +hard+HN,F1,0.017,0.01,0.023,0.0005,3
+CNN +hard -> CNN +hard+HN,AUC,0.01,0.005,0.014,0.0005,3
+CNN +hard -> CNN +hard+HN,caught,-0.08,-0.089,-0.072,0.0005,3
+CNN +hard -> CNN +hard+HN,FA,-0.112,-0.123,-0.102,0.0005,3
+CNN +hard -> CNN +hard+HN,caught_at_5FA,0.021,0.005,0.035,0.011,3
+CNN plain -> CNN +hard+HN,F1,0.114,0.102,0.127,0.0005,3
+CNN plain -> CNN +hard+HN,AUC,0.119,0.106,0.131,0.0005,3
+CNN plain -> CNN +hard+HN,caught,0.27,0.25,0.289,0.0005,3
+CNN plain -> CNN +hard+HN,FA,0.083,0.064,0.101,0.0005,3
+CNN plain -> CNN +hard+HN,caught_at_5FA,0.122,0.099,0.145,0.0005,3
+LR +hard -> LR +hard+HN,F1,0.008,-0.0,0.016,0.056,1
+LR +hard -> LR +hard+HN,AUC,0.019,0.016,0.023,0.0005,1
+LR +hard -> LR +hard+HN,caught,-0.041,-0.052,-0.03,0.0005,1
+LR +hard -> LR +hard+HN,FA,-0.067,-0.08,-0.054,0.0005,1
+LR +hard -> LR +hard+HN,caught_at_5FA,0.023,-0.003,0.041,0.077,1
+SVM +hard -> SVM +hard+HN,F1,0.012,0.003,0.022,0.009,1
+SVM +hard -> SVM +hard+HN,AUC,0.02,0.017,0.023,0.0005,1
+SVM +hard -> SVM +hard+HN,caught,-0.076,-0.088,-0.064,0.0005,1
+SVM +hard -> SVM +hard+HN,FA,-0.111,-0.127,-0.095,0.0005,1
+SVM +hard -> SVM +hard+HN,caught_at_5FA,0.016,-0.004,0.038,0.133,1
+RF +hard -> RF +hard+HN,F1,0.005,-0.015,0.026,0.602,1
+RF +hard -> RF +hard+HN,AUC,0.018,0.011,0.024,0.0005,1
+RF +hard -> RF +hard+HN,caught,-0.337,-0.36,-0.315,0.0005,1
+RF +hard -> RF +hard+HN,FA,-0.36,-0.385,-0.335,0.0005,1
+RF +hard -> RF +hard+HN,caught_at_5FA,-0.016,-0.044,0.015,0.384,1
+NB +hard -> NB +hard+HN,F1,-0.011,-0.02,-0.004,0.005,1
+NB +hard -> NB +hard+HN,AUC,0.001,-0.0,0.001,0.051,1
+NB +hard -> NB +hard+HN,caught,-0.075,-0.087,-0.063,0.0005,1
+NB +hard -> NB +hard+HN,FA,-0.067,-0.079,-0.056,0.0005,1
+NB +hard -> NB +hard+HN,caught_at_5FA,0.003,-0.003,0.006,0.618,1

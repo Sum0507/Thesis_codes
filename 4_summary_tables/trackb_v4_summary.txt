@@ -1,0 +1,49 @@
+
+RUNS PER MODEL (fold x seed, test split):
+                                    runs
+model                                   
+Char-CNN from scratch (1 MB)          15
+Char-CNN from scratch + hard cases    15
+
+UNSEEN-AI TEST: mean over 5 folds, then mean / sd over seeds
+                                   macro_f1        roc_auc           fpr        ai_rec       
+                                       mean    std    mean    std   mean    std   mean    std
+model                                                                                        
+Char-CNN from scratch (1 MB)          0.955  0.011   0.995  0.001  0.012  0.004  0.923  0.025
+Char-CNN from scratch + hard cases    0.961  0.002   0.995  0.000  0.017  0.003  0.938  0.005
+
+UNSEEN-AI TEST macro-F1 per fold (mean over seeds)
+fold                                ChatGPT  DeepSeek  Gemini  Grok-4 Fast  Others
+model                                                                             
+Char-CNN from scratch (1 MB)          0.985     0.880   0.955        0.977   0.978
+Char-CNN from scratch + hard cases    0.982     0.947   0.929        0.979   0.967
+
+PARAPHRASE SET, ALL 5 FOLDS (same basis as Track A table4: BanglaBERT full = 0.659)
+                                    macro_f1  roc_auc  ai_rec    fpr
+model                                                               
+Char-CNN from scratch + hard cases     0.639    0.705   0.752  0.470
+Char-CNN from scratch (1 MB)           0.541    0.596   0.401  0.274
+
+PARAPHRASE SET, seed spread of the all-fold mean (mean / sd over seeds)
+                                     mean    std
+model                                           
+Char-CNN from scratch (1 MB)        0.541  0.005
+Char-CNN from scratch + hard cases  0.639  0.001
+
+PARAPHRASE SET macro-F1 per fold (mean over seeds)
+fold                                ChatGPT  DeepSeek  Gemini  Grok-4 Fast  Others
+model                                                                             
+Char-CNN from scratch (1 MB)          0.546     0.523   0.537        0.566   0.533
+Char-CNN from scratch + hard cases    0.637     0.617   0.642        0.669   0.628
+
+PARAPHRASE SET, ChatGPT-held-out fold only (Track A BanglaBERT full = 0.635 on this slice)
+                                    macro_f1  roc_auc  ai_rec    fpr
+model                                                               
+Char-CNN from scratch (1 MB)           0.546    0.591   0.401  0.273
+Char-CNN from scratch + hard cases     0.637    0.689   0.709  0.431
+
+AI caught on paraphrases by similarity to the human original (all folds, mean)
+pair_sim                            (0.0, 0.5]  (0.5, 0.7]  (0.7, 0.8]  (0.8, 0.9]  (0.9, 1.01]
+model                                                                                          
+Char-CNN from scratch (1 MB)             0.621       0.515       0.353       0.225        0.188
+Char-CNN from scratch + hard cases       0.851       0.830       0.719       0.675        0.530

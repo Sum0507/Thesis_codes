@@ -1,0 +1,135 @@
+fold,model,human_source,n,fpr
+Gemini,LR+TF-IDF,Bangla_AI_HUMAN_Text_For_Classification.xlsx,845,0.05088757396449704
+Gemini,LR+TF-IDF,data_v2.csv (Prothom Alo),655,0.012213740458015267
+ChatGPT,LR+TF-IDF,Bangla_AI_HUMAN_Text_For_Classification.xlsx,615,0.06666666666666667
+ChatGPT,LR+TF-IDF,data_v2.csv (Prothom Alo),481,0.02079002079002079
+DeepSeek,LR+TF-IDF,Bangla_AI_HUMAN_Text_For_Classification.xlsx,272,0.03308823529411765
+DeepSeek,LR+TF-IDF,data_v2.csv (Prothom Alo),214,0.014018691588785047
+Grok-4 Fast,LR+TF-IDF,Bangla_AI_HUMAN_Text_For_Classification.xlsx,128,0.046875
+Grok-4 Fast,LR+TF-IDF,data_v2.csv (Prothom Alo),101,0.019801980198019802
+Others,LR+TF-IDF,Bangla_AI_HUMAN_Text_For_Classification.xlsx,196,0.04591836734693878
+Others,LR+TF-IDF,data_v2.csv (Prothom Alo),154,0.01948051948051948
+Gemini,NB+TF-IDF,Bangla_AI_HUMAN_Text_For_Classification.xlsx,845,0.06745562130177515
+Gemini,NB+TF-IDF,data_v2.csv (Prothom Alo),655,0.00916030534351145
+Gemini,SVM+TF-IDF,Bangla_AI_HUMAN_Text_For_Classification.xlsx,845,0.03550295857988166
+Gemini,SVM+TF-IDF,data_v2.csv (Prothom Alo),655,0.013740458015267175
+Gemini,RF+TF-IDF,Bangla_AI_HUMAN_Text_For_Classification.xlsx,845,0.011834319526627219
+Gemini,RF+TF-IDF,data_v2.csv (Prothom Alo),655,0.00916030534351145
+ChatGPT,NB+TF-IDF,Bangla_AI_HUMAN_Text_For_Classification.xlsx,615,0.12682926829268293
+ChatGPT,NB+TF-IDF,data_v2.csv (Prothom Alo),481,0.033264033264033266
+ChatGPT,SVM+TF-IDF,Bangla_AI_HUMAN_Text_For_Classification.xlsx,615,0.07154471544715447
+ChatGPT,SVM+TF-IDF,data_v2.csv (Prothom Alo),481,0.035343035343035345
+ChatGPT,RF+TF-IDF,Bangla_AI_HUMAN_Text_For_Classification.xlsx,615,0.03902439024390244
+ChatGPT,RF+TF-IDF,data_v2.csv (Prothom Alo),481,0.010395010395010396
+DeepSeek,NB+TF-IDF,Bangla_AI_HUMAN_Text_For_Classification.xlsx,272,0.07720588235294118
+DeepSeek,NB+TF-IDF,data_v2.csv (Prothom Alo),214,0.03271028037383177
+DeepSeek,SVM+TF-IDF,Bangla_AI_HUMAN_Text_For_Classification.xlsx,272,0.04411764705882353
+DeepSeek,SVM+TF-IDF,data_v2.csv (Prothom Alo),214,0.028037383177570093
+DeepSeek,RF+TF-IDF,Bangla_AI_HUMAN_Text_For_Classification.xlsx,272,0.022058823529411766
+DeepSeek,RF+TF-IDF,data_v2.csv (Prothom Alo),214,0.004672897196261682
+Grok-4 Fast,NB+TF-IDF,Bangla_AI_HUMAN_Text_For_Classification.xlsx,128,0.078125
+Grok-4 Fast,NB+TF-IDF,data_v2.csv (Prothom Alo),101,0.04950495049504951
+Grok-4 Fast,SVM+TF-IDF,Bangla_AI_HUMAN_Text_For_Classification.xlsx,128,0.0546875
+Grok-4 Fast,SVM+TF-IDF,data_v2.csv (Prothom Alo),101,0.0297029702970297
+Grok-4 Fast,RF+TF-IDF,Bangla_AI_HUMAN_Text_For_Classification.xlsx,128,0.0234375
+Grok-4 Fast,RF+TF-IDF,data_v2.csv (Prothom Alo),101,0.019801980198019802
+Others,NB+TF-IDF,Bangla_AI_HUMAN_Text_For_Classification.xlsx,196,0.08673469387755102
+Others,NB+TF-IDF,data_v2.csv (Prothom Alo),154,0.045454545454545456
+Others,SVM+TF-IDF,Bangla_AI_HUMAN_Text_For_Classification.xlsx,196,0.05102040816326531
+Others,SVM+TF-IDF,data_v2.csv (Prothom Alo),154,0.05194805194805195
+Others,RF+TF-IDF,Bangla_AI_HUMAN_Text_For_Classification.xlsx,196,0.02040816326530612
+Others,RF+TF-IDF,data_v2.csv (Prothom Alo),154,0.012987012987012988
+Gemini,BanglaBERT (lora),Bangla_AI_HUMAN_Text_For_Classification.xlsx,845,0.0
+Gemini,BanglaBERT (lora),data_v2.csv (Prothom Alo),655,0.0015267175572519084
+Gemini,BanglaBERT (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,845,0.0
+Gemini,BanglaBERT (full),data_v2.csv (Prothom Alo),655,0.0015267175572519084
+Gemini,XLM-RoBERTa (lora),Bangla_AI_HUMAN_Text_For_Classification.xlsx,845,0.016568047337278107
+Gemini,XLM-RoBERTa (lora),data_v2.csv (Prothom Alo),655,0.010687022900763359
+Gemini,XLM-RoBERTa (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,845,0.010650887573964497
+Gemini,XLM-RoBERTa (full),data_v2.csv (Prothom Alo),655,0.0061068702290076335
+Gemini,DistilBERT (lora),Bangla_AI_HUMAN_Text_For_Classification.xlsx,845,0.02603550295857988
+Gemini,DistilBERT (lora),data_v2.csv (Prothom Alo),655,0.02748091603053435
+Gemini,DistilBERT (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,845,0.011834319526627219
+Gemini,DistilBERT (full),data_v2.csv (Prothom Alo),655,0.022900763358778626
+ChatGPT,BanglaBERT (lora),Bangla_AI_HUMAN_Text_For_Classification.xlsx,615,0.004878048780487805
+ChatGPT,BanglaBERT (lora),data_v2.csv (Prothom Alo),481,0.0
+ChatGPT,BanglaBERT (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,615,0.0032520325203252032
+ChatGPT,BanglaBERT (full),data_v2.csv (Prothom Alo),481,0.0
+ChatGPT,XLM-RoBERTa (lora),Bangla_AI_HUMAN_Text_For_Classification.xlsx,615,0.02926829268292683
+ChatGPT,XLM-RoBERTa (lora),data_v2.csv (Prothom Alo),481,0.006237006237006237
+ChatGPT,XLM-RoBERTa (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,615,0.0032520325203252032
+ChatGPT,XLM-RoBERTa (full),data_v2.csv (Prothom Alo),481,0.002079002079002079
+ChatGPT,DistilBERT (lora),Bangla_AI_HUMAN_Text_For_Classification.xlsx,615,0.014634146341463415
+ChatGPT,DistilBERT (lora),data_v2.csv (Prothom Alo),481,0.012474012474012475
+ChatGPT,DistilBERT (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,615,0.0032520325203252032
+ChatGPT,DistilBERT (full),data_v2.csv (Prothom Alo),481,0.016632016632016633
+DeepSeek,BanglaBERT (lora),Bangla_AI_HUMAN_Text_For_Classification.xlsx,272,0.003676470588235294
+DeepSeek,BanglaBERT (lora),data_v2.csv (Prothom Alo),214,0.0
+DeepSeek,BanglaBERT (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,272,0.003676470588235294
+DeepSeek,BanglaBERT (full),data_v2.csv (Prothom Alo),214,0.0
+DeepSeek,XLM-RoBERTa (lora),Bangla_AI_HUMAN_Text_For_Classification.xlsx,272,0.025735294117647058
+DeepSeek,XLM-RoBERTa (lora),data_v2.csv (Prothom Alo),214,0.009345794392523364
+DeepSeek,XLM-RoBERTa (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,272,0.007352941176470588
+DeepSeek,XLM-RoBERTa (full),data_v2.csv (Prothom Alo),214,0.009345794392523364
+DeepSeek,DistilBERT (lora),Bangla_AI_HUMAN_Text_For_Classification.xlsx,272,0.011029411764705883
+DeepSeek,DistilBERT (lora),data_v2.csv (Prothom Alo),214,0.02336448598130841
+DeepSeek,DistilBERT (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,272,0.003676470588235294
+DeepSeek,DistilBERT (full),data_v2.csv (Prothom Alo),214,0.009345794392523364
+Grok-4 Fast,BanglaBERT (lora),Bangla_AI_HUMAN_Text_For_Classification.xlsx,128,0.0078125
+Grok-4 Fast,BanglaBERT (lora),data_v2.csv (Prothom Alo),101,0.0
+Grok-4 Fast,BanglaBERT (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,128,0.0078125
+Grok-4 Fast,BanglaBERT (full),data_v2.csv (Prothom Alo),101,0.0
+Grok-4 Fast,XLM-RoBERTa (lora),Bangla_AI_HUMAN_Text_For_Classification.xlsx,128,0.015625
+Grok-4 Fast,XLM-RoBERTa (lora),data_v2.csv (Prothom Alo),101,0.009900990099009901
+Grok-4 Fast,XLM-RoBERTa (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,128,0.015625
+Grok-4 Fast,XLM-RoBERTa (full),data_v2.csv (Prothom Alo),101,0.009900990099009901
+Grok-4 Fast,DistilBERT (lora),Bangla_AI_HUMAN_Text_For_Classification.xlsx,128,0.0234375
+Grok-4 Fast,DistilBERT (lora),data_v2.csv (Prothom Alo),101,0.019801980198019802
+Grok-4 Fast,DistilBERT (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,128,0.0078125
+Grok-4 Fast,DistilBERT (full),data_v2.csv (Prothom Alo),101,0.0
+Others,BanglaBERT (lora),Bangla_AI_HUMAN_Text_For_Classification.xlsx,196,0.00510204081632653
+Others,BanglaBERT (lora),data_v2.csv (Prothom Alo),154,0.0
+Others,BanglaBERT (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,196,0.00510204081632653
+Others,BanglaBERT (full),data_v2.csv (Prothom Alo),154,0.0
+Others,XLM-RoBERTa (lora),Bangla_AI_HUMAN_Text_For_Classification.xlsx,196,0.03571428571428571
+Others,XLM-RoBERTa (lora),data_v2.csv (Prothom Alo),154,0.006493506493506494
+Others,XLM-RoBERTa (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,196,0.02040816326530612
+Others,XLM-RoBERTa (full),data_v2.csv (Prothom Alo),154,0.006493506493506494
+Others,DistilBERT (lora),Bangla_AI_HUMAN_Text_For_Classification.xlsx,196,0.030612244897959183
+Others,DistilBERT (lora),data_v2.csv (Prothom Alo),154,0.025974025974025976
+Others,DistilBERT (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,196,0.01020408163265306
+Others,DistilBERT (full),data_v2.csv (Prothom Alo),154,0.006493506493506494
+Gemini,Bangla-BERT (Sagor) (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,845,0.014201183431952662
+Gemini,Bangla-BERT (Sagor) (full),data_v2.csv (Prothom Alo),655,0.021374045801526718
+Gemini,MuRIL (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,845,0.0035502958579881655
+Gemini,MuRIL (full),data_v2.csv (Prothom Alo),655,0.0
+Gemini,IndicBERT v2 (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,845,0.001183431952662722
+Gemini,IndicBERT v2 (full),data_v2.csv (Prothom Alo),655,0.0
+ChatGPT,Bangla-BERT (Sagor) (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,615,0.00975609756097561
+ChatGPT,Bangla-BERT (Sagor) (full),data_v2.csv (Prothom Alo),481,0.016632016632016633
+ChatGPT,MuRIL (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,615,0.008130081300813009
+ChatGPT,MuRIL (full),data_v2.csv (Prothom Alo),481,0.0
+ChatGPT,IndicBERT v2 (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,615,0.008130081300813009
+ChatGPT,IndicBERT v2 (full),data_v2.csv (Prothom Alo),481,0.002079002079002079
+DeepSeek,Bangla-BERT (Sagor) (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,272,0.01838235294117647
+DeepSeek,Bangla-BERT (Sagor) (full),data_v2.csv (Prothom Alo),214,0.014018691588785047
+DeepSeek,MuRIL (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,272,0.011029411764705883
+DeepSeek,MuRIL (full),data_v2.csv (Prothom Alo),214,0.0
+DeepSeek,IndicBERT v2 (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,272,0.007352941176470588
+DeepSeek,IndicBERT v2 (full),data_v2.csv (Prothom Alo),214,0.004672897196261682
+Grok-4 Fast,Bangla-BERT (Sagor) (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,128,0.015625
+Grok-4 Fast,Bangla-BERT (Sagor) (full),data_v2.csv (Prothom Alo),101,0.019801980198019802
+Grok-4 Fast,MuRIL (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,128,0.0078125
+Grok-4 Fast,MuRIL (full),data_v2.csv (Prothom Alo),101,0.0
+Grok-4 Fast,IndicBERT v2 (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,128,0.0078125
+Grok-4 Fast,IndicBERT v2 (full),data_v2.csv (Prothom Alo),101,0.0
+Others,Bangla-BERT (Sagor) (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,196,0.02040816326530612
+Others,Bangla-BERT (Sagor) (full),data_v2.csv (Prothom Alo),154,0.012987012987012988
+Others,MuRIL (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,196,0.01020408163265306
+Others,MuRIL (full),data_v2.csv (Prothom Alo),154,0.0
+Others,IndicBERT v2 (full),Bangla_AI_HUMAN_Text_For_Classification.xlsx,196,0.00510204081632653
+Others,IndicBERT v2 (full),data_v2.csv (Prothom Alo),154,0.006493506493506494
+Gemini,BanglaBERT (full) @512,Bangla_AI_HUMAN_Text_For_Classification.xlsx,845,0.002366863905325444
+Gemini,BanglaBERT (full) @512,data_v2.csv (Prothom Alo),655,0.0030534351145038168
+Gemini,XLM-RoBERTa (full) @512,Bangla_AI_HUMAN_Text_For_Classification.xlsx,845,0.002366863905325444
+Gemini,XLM-RoBERTa (full) @512,data_v2.csv (Prothom Alo),655,0.0015267175572519084

@@ -1,0 +1,37 @@
+model,rule,answered,answered_human,FA,caught
+BB A plain,none,1.0,1.0,0.311,0.569
+BB A plain,abstain <100 words,0.097,0.106,0.184,0.461
+BB A plain,abstain 0.4-0.6,0.972,0.974,0.306,0.57
+BB A plain,both,0.095,0.104,0.176,0.46
+BB B +hard,none,1.0,1.0,0.441,0.899
+BB B +hard,abstain <100 words,0.097,0.106,0.187,0.668
+BB B +hard,abstain 0.4-0.6,0.962,0.944,0.439,0.908
+BB B +hard,both,0.094,0.103,0.174,0.675
+CNN plain,none,1.0,1.0,0.274,0.401
+CNN plain,abstain <100 words,0.097,0.106,0.173,0.29
+CNN plain,abstain 0.4-0.6,0.933,0.937,0.26,0.394
+CNN plain,both,0.092,0.101,0.162,0.281
+CNN +hard,none,1.0,1.0,0.47,0.752
+CNN +hard,abstain <100 words,0.097,0.106,0.262,0.591
+CNN +hard,abstain 0.4-0.6,0.886,0.865,0.464,0.773
+CNN +hard,both,0.088,0.096,0.242,0.59
+CNN +hard+HN,none,1.0,1.0,0.357,0.671
+CNN +hard+HN,abstain <100 words,0.097,0.106,0.235,0.541
+CNN +hard+HN,abstain 0.4-0.6,0.866,0.858,0.335,0.687
+CNN +hard+HN,both,0.087,0.095,0.199,0.547
+SVM +hard,none,1.0,1.0,0.352,0.699
+SVM +hard,abstain <100 words,0.097,0.106,0.255,0.639
+SVM +hard,abstain 0.4-0.6,0.874,0.872,0.328,0.723
+SVM +hard,both,0.084,0.095,0.239,0.671
+SVM +hard+HN,none,1.0,1.0,0.241,0.623
+SVM +hard+HN,abstain <100 words,0.097,0.106,0.194,0.598
+SVM +hard+HN,abstain 0.4-0.6,0.864,0.876,0.209,0.643
+SVM +hard+HN,both,0.083,0.094,0.161,0.634
+RF +hard+HN,none,1.0,1.0,0.194,0.519
+RF +hard+HN,abstain <100 words,0.097,0.106,0.265,0.551
+RF +hard+HN,abstain 0.4-0.6,0.462,0.577,0.091,0.551
+RF +hard+HN,both,0.052,0.062,0.137,0.647
+LR +hard+HN,none,1.0,1.0,0.234,0.535
+LR +hard+HN,abstain <100 words,0.097,0.106,0.194,0.531
+LR +hard+HN,abstain 0.4-0.6,0.709,0.738,0.157,0.552
+LR +hard+HN,both,0.064,0.076,0.144,0.564

@@ -1,0 +1,101 @@
+model,seed,pair_sim,n,ai_recall
+Proposed D (hard cases + contrastive),42,"(0.0, 0.5]",48,0.9583333333333334
+Proposed D (hard cases + contrastive),42,"(0.5, 0.7]",259,0.9382239382239382
+Proposed D (hard cases + contrastive),42,"(0.7, 0.8]",238,0.9369747899159664
+Proposed D (hard cases + contrastive),42,"(0.8, 0.9]",167,0.9101796407185628
+Proposed D (hard cases + contrastive),42,"(0.9, 1.01]",107,0.5794392523364486
+Proposed D (hard cases + contrastive) [kNN],42,"(0.0, 0.5]",48,0.9375
+Proposed D (hard cases + contrastive) [kNN],42,"(0.5, 0.7]",259,0.8532818532818532
+Proposed D (hard cases + contrastive) [kNN],42,"(0.7, 0.8]",238,0.8781512605042017
+Proposed D (hard cases + contrastive) [kNN],42,"(0.8, 0.9]",167,0.8682634730538922
+Proposed D (hard cases + contrastive) [kNN],42,"(0.9, 1.01]",107,0.5327102803738317
+BanglaBERT mean-pool CE (our loop),42,"(0.0, 0.5]",48,0.875
+BanglaBERT mean-pool CE (our loop),42,"(0.5, 0.7]",259,0.694980694980695
+BanglaBERT mean-pool CE (our loop),42,"(0.7, 0.8]",238,0.5840336134453782
+BanglaBERT mean-pool CE (our loop),42,"(0.8, 0.9]",167,0.41317365269461076
+BanglaBERT mean-pool CE (our loop),42,"(0.9, 1.01]",107,0.19626168224299065
+BanglaBERT mean-pool CE (our loop) [kNN],42,"(0.0, 0.5]",48,0.8541666666666666
+BanglaBERT mean-pool CE (our loop) [kNN],42,"(0.5, 0.7]",259,0.6911196911196911
+BanglaBERT mean-pool CE (our loop) [kNN],42,"(0.7, 0.8]",238,0.592436974789916
+BanglaBERT mean-pool CE (our loop) [kNN],42,"(0.8, 0.9]",167,0.41916167664670656
+BanglaBERT mean-pool CE (our loop) [kNN],42,"(0.9, 1.01]",107,0.18691588785046728
+BanglaBERT + hard cases,42,"(0.0, 0.5]",48,1.0
+BanglaBERT + hard cases,42,"(0.5, 0.7]",259,0.9691119691119691
+BanglaBERT + hard cases,42,"(0.7, 0.8]",238,0.9621848739495799
+BanglaBERT + hard cases,42,"(0.8, 0.9]",167,0.9161676646706587
+BanglaBERT + hard cases,42,"(0.9, 1.01]",107,0.6355140186915887
+BanglaBERT + hard cases [kNN],42,"(0.0, 0.5]",48,1.0
+BanglaBERT + hard cases [kNN],42,"(0.5, 0.7]",259,0.9420849420849421
+BanglaBERT + hard cases [kNN],42,"(0.7, 0.8]",238,0.9621848739495799
+BanglaBERT + hard cases [kNN],42,"(0.8, 0.9]",167,0.9041916167664671
+BanglaBERT + hard cases [kNN],42,"(0.9, 1.01]",107,0.6261682242990654
+Proposed D (hard cases + contrastive),43,"(0.0, 0.5]",48,0.9583333333333334
+Proposed D (hard cases + contrastive),43,"(0.5, 0.7]",259,0.9613899613899614
+Proposed D (hard cases + contrastive),43,"(0.7, 0.8]",238,0.9285714285714286
+Proposed D (hard cases + contrastive),43,"(0.8, 0.9]",167,0.9101796407185628
+Proposed D (hard cases + contrastive),43,"(0.9, 1.01]",107,0.5607476635514018
+Proposed D (hard cases + contrastive) [kNN],43,"(0.0, 0.5]",48,0.9375
+Proposed D (hard cases + contrastive) [kNN],43,"(0.5, 0.7]",259,0.9459459459459459
+Proposed D (hard cases + contrastive) [kNN],43,"(0.7, 0.8]",238,0.9159663865546218
+Proposed D (hard cases + contrastive) [kNN],43,"(0.8, 0.9]",167,0.9041916167664671
+Proposed D (hard cases + contrastive) [kNN],43,"(0.9, 1.01]",107,0.5420560747663551
+BanglaBERT mean-pool CE (our loop),43,"(0.0, 0.5]",48,0.75
+BanglaBERT mean-pool CE (our loop),43,"(0.5, 0.7]",259,0.749034749034749
+BanglaBERT mean-pool CE (our loop),43,"(0.7, 0.8]",238,0.6176470588235294
+BanglaBERT mean-pool CE (our loop),43,"(0.8, 0.9]",167,0.47305389221556887
+BanglaBERT mean-pool CE (our loop),43,"(0.9, 1.01]",107,0.2523364485981308
+BanglaBERT mean-pool CE (our loop) [kNN],43,"(0.0, 0.5]",48,0.8125
+BanglaBERT mean-pool CE (our loop) [kNN],43,"(0.5, 0.7]",259,0.7876447876447876
+BanglaBERT mean-pool CE (our loop) [kNN],43,"(0.7, 0.8]",238,0.6848739495798319
+BanglaBERT mean-pool CE (our loop) [kNN],43,"(0.8, 0.9]",167,0.5329341317365269
+BanglaBERT mean-pool CE (our loop) [kNN],43,"(0.9, 1.01]",107,0.29906542056074764
+Proposed D (hard cases + contrastive),44,"(0.0, 0.5]",48,0.7708333333333334
+Proposed D (hard cases + contrastive),44,"(0.5, 0.7]",259,0.7760617760617761
+Proposed D (hard cases + contrastive),44,"(0.7, 0.8]",238,0.8235294117647058
+Proposed D (hard cases + contrastive),44,"(0.8, 0.9]",167,0.8682634730538922
+Proposed D (hard cases + contrastive),44,"(0.9, 1.01]",107,0.6448598130841121
+Proposed D (hard cases + contrastive) [kNN],44,"(0.0, 0.5]",48,0.6666666666666666
+Proposed D (hard cases + contrastive) [kNN],44,"(0.5, 0.7]",259,0.6216216216216216
+Proposed D (hard cases + contrastive) [kNN],44,"(0.7, 0.8]",238,0.7142857142857143
+Proposed D (hard cases + contrastive) [kNN],44,"(0.8, 0.9]",167,0.7485029940119761
+Proposed D (hard cases + contrastive) [kNN],44,"(0.9, 1.01]",107,0.5887850467289719
+BanglaBERT mean-pool CE (our loop),44,"(0.0, 0.5]",48,0.6875
+BanglaBERT mean-pool CE (our loop),44,"(0.5, 0.7]",259,0.5405405405405406
+BanglaBERT mean-pool CE (our loop),44,"(0.7, 0.8]",238,0.3949579831932773
+BanglaBERT mean-pool CE (our loop),44,"(0.8, 0.9]",167,0.2634730538922156
+BanglaBERT mean-pool CE (our loop),44,"(0.9, 1.01]",107,0.205607476635514
+BanglaBERT mean-pool CE (our loop) [kNN],44,"(0.0, 0.5]",48,0.6458333333333334
+BanglaBERT mean-pool CE (our loop) [kNN],44,"(0.5, 0.7]",259,0.4826254826254826
+BanglaBERT mean-pool CE (our loop) [kNN],44,"(0.7, 0.8]",238,0.36554621848739494
+BanglaBERT mean-pool CE (our loop) [kNN],44,"(0.8, 0.9]",167,0.2155688622754491
+BanglaBERT mean-pool CE (our loop) [kNN],44,"(0.9, 1.01]",107,0.17757009345794392
+BanglaBERT + hard cases,43,"(0.0, 0.5]",48,1.0
+BanglaBERT + hard cases,43,"(0.5, 0.7]",259,0.9884169884169884
+BanglaBERT + hard cases,43,"(0.7, 0.8]",238,0.9663865546218487
+BanglaBERT + hard cases,43,"(0.8, 0.9]",167,0.9341317365269461
+BanglaBERT + hard cases,43,"(0.9, 1.01]",107,0.616822429906542
+BanglaBERT + hard cases [kNN],43,"(0.0, 0.5]",48,1.0
+BanglaBERT + hard cases [kNN],43,"(0.5, 0.7]",259,0.9922779922779923
+BanglaBERT + hard cases [kNN],43,"(0.7, 0.8]",238,0.9705882352941176
+BanglaBERT + hard cases [kNN],43,"(0.8, 0.9]",167,0.9520958083832335
+BanglaBERT + hard cases [kNN],43,"(0.9, 1.01]",107,0.6822429906542056
+BanglaBERT + hard cases,44,"(0.0, 0.5]",48,0.7916666666666666
+BanglaBERT + hard cases,44,"(0.5, 0.7]",259,0.8571428571428571
+BanglaBERT + hard cases,44,"(0.7, 0.8]",238,0.8361344537815126
+BanglaBERT + hard cases,44,"(0.8, 0.9]",167,0.844311377245509
+BanglaBERT + hard cases,44,"(0.9, 1.01]",107,0.5887850467289719
+BanglaBERT + hard cases [kNN],44,"(0.0, 0.5]",48,0.7916666666666666
+BanglaBERT + hard cases [kNN],44,"(0.5, 0.7]",259,0.7876447876447876
+BanglaBERT + hard cases [kNN],44,"(0.7, 0.8]",238,0.7941176470588235
+BanglaBERT + hard cases [kNN],44,"(0.8, 0.9]",167,0.8383233532934131
+BanglaBERT + hard cases [kNN],44,"(0.9, 1.01]",107,0.6448598130841121
+Char-CNN from scratch (1 MB),42,"(0.0, 0.5]",48,0.6666666666666666
+Char-CNN from scratch (1 MB),42,"(0.5, 0.7]",259,0.5907335907335908
+Char-CNN from scratch (1 MB),42,"(0.7, 0.8]",238,0.42016806722689076
+Char-CNN from scratch (1 MB),42,"(0.8, 0.9]",167,0.2994011976047904
+Char-CNN from scratch (1 MB),42,"(0.9, 1.01]",107,0.24299065420560748
+Char-CNN from scratch + hard cases,42,"(0.0, 0.5]",48,0.8333333333333334
+Char-CNN from scratch + hard cases,42,"(0.5, 0.7]",259,0.7683397683397684
+Char-CNN from scratch + hard cases,42,"(0.7, 0.8]",238,0.6386554621848739
+Char-CNN from scratch + hard cases,42,"(0.8, 0.9]",167,0.592814371257485
+Char-CNN from scratch + hard cases,42,"(0.9, 1.01]",107,0.4205607476635514

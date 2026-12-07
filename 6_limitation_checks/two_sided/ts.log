@@ -1,0 +1,30 @@
+train 12180 dropped 0
+{'plain': 10941, 'hard': 14951, 'hard+hn': 16956} pairs 2005
+LR plain done
+SVM plain done
+RF plain done
+LR hard done
+SVM hard done
+RF hard done
+LR hard+hn done
+SVM hard+hn done
+RF hard+hn done
+cnn plain 0 0.9034
+cnn plain 1 0.9827
+cnn plain 2 0.9844
+cnn plain 3 0.9902
+cnn plain 4 0.9877
+cnn plain 5 0.9885
+cnn hard 0 0.921
+cnn hard 1 0.9644
+cnn hard 2 0.9795
+cnn hard 3 0.9642
+cnn hard 4 0.9761
+cnn hard 5 0.969
+cnn hard+hn 0 0.9604
+cnn hard+hn 1 0.9819
+cnn hard+hn 2 0.9786
+cnn hard+hn 3 0.9885
+cnn hard+hn 4 0.9861
+cnn hard+hn 5 0.9728
+ALL DONE

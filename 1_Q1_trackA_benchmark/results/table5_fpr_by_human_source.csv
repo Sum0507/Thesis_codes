@@ -1,0 +1,16 @@
+model,Bangla_AI_HUMAN_Text_For_Classification.xlsx,data_v2.csv (Prothom Alo)
+Bangla-BERT (Sagor) (full),0.016,0.017
+BanglaBERT (full),0.004,0.0
+BanglaBERT (full) @512,0.002,0.003
+BanglaBERT (lora),0.004,0.0
+DistilBERT (full),0.007,0.011
+DistilBERT (lora),0.021,0.022
+IndicBERT v2 (full),0.006,0.003
+LR+TF-IDF,0.049,0.017
+MuRIL (full),0.008,0.0
+NB+TF-IDF,0.087,0.034
+RF+TF-IDF,0.023,0.011
+SVM+TF-IDF,0.051,0.032
+XLM-RoBERTa (full),0.011,0.007
+XLM-RoBERTa (full) @512,0.002,0.002
+XLM-RoBERTa (lora),0.025,0.009

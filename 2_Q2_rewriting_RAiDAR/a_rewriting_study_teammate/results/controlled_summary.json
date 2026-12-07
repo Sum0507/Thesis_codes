@@ -1,0 +1,13 @@
+{
+  "note": "Controlled experiment (Kaggle V9). 250 held-out pairs, Gemini gemini-3.8-flash, cost about $0.66, 18 min. AUC_AI vs the same 250 human texts; rewriting direction = 'AI edited more'.",
+  "mean_gemini_fix_distance": {"human": 0.0912, "chatgpt_paraphrase": 0.2553, "gemini_paraphrase": 0.0644, "gemini_free": 0.0212},
+  "rewriting_auc_ai": {"chatgpt_paraphrase": 0.852, "gemini_paraphrase": 0.4135, "gemini_free": 0.1702},
+  "gemini_free_ai_edited_more_pct": 16,
+  "loglikelihood_auc_ai": {"chatgpt_paraphrase": 0.2549, "gemini_paraphrase": 0.4393, "gemini_free": 0.6907},
+  "fast_detectgpt_auc_ai": {"chatgpt_paraphrase": 0.3015, "gemini_paraphrase": 0.3934, "gemini_free": 0.5801},
+  "binoculars_auc_ai": {"chatgpt_paraphrase": 0.4741, "gemini_paraphrase": 0.4352, "gemini_free": 0.5835},
+  "banglabert_auc_ai": {"chatgpt_paraphrase": 0.969, "gemini_paraphrase": 0.6356, "gemini_free": 0.4981},
+  "banglabert_flagged_ai_pct": {"human": 5.6, "chatgpt_paraphrase": 91.6, "gemini_paraphrase": 14.8, "gemini_free": 3.2},
+  "mean_length_chars": {"human": 229, "chatgpt_paraphrase": 234, "gemini_paraphrase": 260, "gemini_free": 307},
+  "distance_to_human_text": {"chatgpt_paraphrase": 0.44, "gemini_paraphrase": 0.65, "gemini_free": 0.77}
+}

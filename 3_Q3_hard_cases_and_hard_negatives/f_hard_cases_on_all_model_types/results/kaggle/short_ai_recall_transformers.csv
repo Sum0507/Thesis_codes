@@ -1,0 +1,11 @@
+model,cond,short_AI_recall
+BanglaBERT (full),raw+hard,0.991183574879227
+BanglaBERT (full),raw+hard+hn,0.9706853084690696
+BanglaBERT (lora),raw+hard,0.9814694136148164
+BanglaBERT (lora),raw+hard+hn,0.9779824302163191
+IndicBERT v2 (full),raw+hard,0.9935987509758002
+IndicBERT v2 (full),raw+hard+hn,0.9896631823461093
+MuRIL (full),raw+hard,0.9859385783298826
+MuRIL (full),raw+hard+hn,0.9732208082950395
+XLM-RoBERTa (full),raw+hard,0.9988095238095237
+XLM-RoBERTa (full),raw+hard+hn,0.9961697722567286

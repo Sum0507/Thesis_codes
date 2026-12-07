@@ -1,0 +1,5 @@
+DeepSeek own vs other: +1.32 pct points [0.94, 1.70]
+DeepSeek own vs human: +1.73 [1.29, 2.19]
+Gemini own vs other: +0.44 [-0.66, 1.88] (CI includes 0)
+Gemini own vs human: +0.96 [0.28, 1.67]
+142 topics, topic bootstrap 5000, seed 42, from cross-rewriter/results/round2_distances.csv

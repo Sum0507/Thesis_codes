@@ -1,0 +1,16 @@
+,human texts changed,AI texts changed
+unicode NFC,7613,5891
+HTML tags,3,0
+URLs,60,0
+Ittefaq byline line,1959,0
+"""আরও পড়ুন"" line",1491,0
+"""আরও পড়ুন"" inline",26,0
+Google News promo,1,0
+reference markers [১] / [cite: 1],108,10
+Wikipedia tags / e-mail mask,3,0
+zero-width / soft hyphen,378,87
+NBSP -> space,347,0
+"all quote marks -> """,3301,2272
+collapse whitespace,2599,618
+space before punctuation,1033,442
+PDF repair,0,579

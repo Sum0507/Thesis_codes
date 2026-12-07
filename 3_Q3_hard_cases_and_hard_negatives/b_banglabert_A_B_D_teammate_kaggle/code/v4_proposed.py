@@ -1,0 +1,229 @@
+# BanglaRAiDAR: proposed detector and 1 MB CNN re-run on the cleaned v4 dataset, with EXACTLY the Track A v4 protocol
+# (same data loading + BUET normalizer, same near-duplicate clusters, same 5 folds incl. validation split, same metrics,
+#  same validation-threshold rule, same ChatGPT paraphrase test set), so they sit in one table with the 13 v4 baselines.
+# Models (run as:  python v4_proposed.py <job> <gpu> [runs, e.g. D42,A42]):
+#   job 'bert' : BanglaBERT, mean pooling, our training loop (3 epochs, lr 2e-5, batch 32, 256 tokens):
+#                A = cross-entropy only (our-loop baseline)   B = + hard-case paraphrases   D = + hard cases + contrastive (proposed)
+#                head score and kNN score (k = 20); seeds 42, 43, 44
+#   job 'cnn'  : char-CNN from scratch (1 MB), plain and + hard cases, seed 42
+# Hard-case pairs come from the 14,133-text data; each is mapped to its v4 row and used only when that human text is in the
+# fold's TRAINING set (never validation, test or the paraphrase set). Gemini paraphrases are dropped in the Gemini fold.
+import os, sys, re, glob, json, time, math, gzip, base64, warnings, numpy as np, pandas as pd
+warnings.filterwarnings('ignore')
+JOB, GPU = sys.argv[1], sys.argv[2]
+TAG = JOB + ('_' + sys.argv[3].replace(',', '-') if len(sys.argv) > 3 else '')
+os.environ['CUDA_VISIBLE_DEVICES'] = GPU
+import torch, torch.nn as nn, torch.nn.functional as Fn
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.metrics import (accuracy_score, f1_score, precision_recall_fscore_support, average_precision_score,
+                             roc_auc_score, roc_curve)
+from scipy.sparse import csr_matrix
+from scipy.sparse.csgraph import connected_components
+OUT = '/kaggle/working'; T0 = time.time(); SMOKE = os.environ.get('SMOKE') == '1'
+def log(*a): print(f'[{JOB} {(time.time() - T0) / 60:.0f}m]', *a, flush=True)
+# ---------------- Track A v4 settings (copied) ----------------
+SEED, NEARDUP_THRESHOLD, MAX_TEST_AI, VAL_FRAC, TARGET_FPR, N_BOOT = 42, 0.80, 1500, 0.10, 0.05, 1000
+FOLDS = {'Gemini': ['Gemini'], 'ChatGPT': ['ChatGPT'], 'DeepSeek': ['DeepSeek'], 'Grok-4 Fast': ['Grok-4 Fast'],
+         'Others': ['Kimi K2.5', 'Claude AI', 'GLM 4.7', 'Grok-4.1 Fast', 'Qwen 3 Max', 'Copilot']}
+EXPECT = {'Gemini': (6673, 741, 3000), 'ChatGPT': (8989, 997, 2192), 'DeepSeek': (10088, 1120, 972),
+          'Grok-4 Fast': (10551, 1171, 458), 'Others': (10333, 1147, 700)}          # Track A printout (train, val, test)
+ALL = pd.read_csv(sorted(glob.glob('/kaggle/working/bangla_clean_v4.csv') + glob.glob('/kaggle/input/**/bangla_clean_v4.csv', recursive=True))[0]).reset_index(drop=True)
+assert len(ALL) == 14114, len(ALL)
+try:
+    from normalizer import normalize as buet_normalize
+    NORM = lambda s: re.sub(r'\s+', ' ', buet_normalize(str(s))).strip()
+    ALL['text'] = ALL.text.map(NORM); log('BUET normalizer applied')
+except Exception as e:
+    NORM = lambda s: re.sub(r'\s+', ' ', str(s)).strip(); log('!! BUET normalizer NOT available:', e)
+ALL['word_count'] = ALL.text.str.split().str.len()
+df = ALL[ALL.subset == 'main'].copy(); para = ALL[ALL.subset == 'paraphrase'].copy()
+X = TfidfVectorizer(ngram_range=(1, 2), min_df=2, max_features=200000, sublinear_tf=True).fit_transform(ALL.text)
+n = X.shape[0]; R, C = [], []
+for s in range(0, n, 500):
+    sim = (X[s:s + 500] @ X.T).toarray(); r, c = np.where(sim >= NEARDUP_THRESHOLD); k = (r + s) != c
+    R.append(r[k] + s); C.append(c[k])
+R, C = np.concatenate(R), np.concatenate(C)
+_, ALL['cluster'] = connected_components(csr_matrix((np.ones(len(R)), (R, C)), shape=(n, n)), directed=False)
+df['cluster'] = ALL.loc[df.index, 'cluster']; para['cluster'] = ALL.loc[para.index, 'cluster']; PARA_CLUSTERS = set(para.cluster)
+del X
+def take_clusters(rows, target, rng):
+    sizes = rows.groupby('cluster').size(); order = sizes.index.to_numpy().copy(); rng.shuffle(order)
+    chosen, tot = [], 0
+    for c in order:
+        if tot >= target: break
+        chosen.append(c); tot += sizes[c]
+    return rows[rows.cluster.isin(chosen)]
+def make_fold(df, holdout_gens, seed=SEED):
+    rng = np.random.RandomState(seed)
+    ai_all = df[(df.label == 1) & df.generator.isin(holdout_gens)]
+    ai_test = take_clusters(ai_all, MAX_TEST_AI, rng) if len(ai_all) > MAX_TEST_AI else ai_all
+    hu_test = take_clusters(df[df.label == 0], len(ai_test), rng)
+    test = pd.concat([ai_test, hu_test]); rest = df.drop(ai_all.index).drop(hu_test.index)
+    bad = rest.cluster.isin(set(test.cluster)) | rest.cluster.isin(PARA_CLUSTERS); rest = rest[~bad]
+    val = pd.concat([take_clusters(rest[rest.label == l], int(VAL_FRAC * (rest.label == l).sum()), rng) for l in (0, 1)])
+    return rest.drop(val.index).copy(), val.copy(), test.copy()
+FOLD = {f: make_fold(df, g) for f, g in FOLDS.items()}
+for f, (tr, va, te) in FOLD.items():
+    ok = (len(tr), len(va), len(te)) == EXPECT[f]
+    log(f'{f:12s} train {len(tr)} val {len(va)} test {len(te)}', 'same as Track A' if ok else f'!! Track A had {EXPECT[f]}')
+# ---------------- hard-case pairs mapped to v4 rows ----------------
+AUG = pd.read_csv(sorted(glob.glob('/kaggle/input/**/hardcase_pairs_all.csv', recursive=True))[0]); AUG = AUG[AUG.ok].copy()
+dk, dv = gzip.decompress(base64.b64decode(open(f'{OUT}/augmap.b64').read())).decode().split('|')
+ks = np.cumsum([int(x) for x in dk.split()]); MAP = {int(k): int(k) + int(v) for k, v in zip(ks, dv.split())}
+AUG['v4_row'] = AUG.src_row.map(MAP); AUG = AUG.dropna(subset=['v4_row']); AUG['v4_row'] = AUG.v4_row.astype(int)
+AUG['paraphrase'] = AUG.paraphrase.map(NORM); AUG['human_snippet'] = AUG.human_snippet.map(NORM)
+log('hard-case pairs mapped to v4:', len(AUG), AUG.method.value_counts().to_dict())
+def with_aug(train, fold):
+    k = AUG[AUG.v4_row.isin(train.index)]
+    if fold == 'Gemini': k = k[k.method != 'gemini_para']
+    ai = pd.DataFrame({'text': k.paraphrase.values, 'label': 1, 'generator': ('aug_' + k.method).values})
+    hu = pd.DataFrame({'text': k.human_snippet.values, 'label': 0, 'generator': 'Human'})
+    log(f'  {fold}: + {len(k)} hard-case pairs')
+    return pd.concat([train[['text', 'label', 'generator']], ai, hu], ignore_index=True).sample(frac=1, random_state=42)
+# ---------------- metrics (Track A v4, copied) ----------------
+def evaluate(y, p, thr=0.5):
+    pred = (p >= thr).astype(int)
+    pr, rc, f1, _ = precision_recall_fscore_support(y, pred, labels=[0, 1], zero_division=0)
+    out = dict(acc=accuracy_score(y, pred), macro_f1=f1.mean(), human_f1=f1[0], ai_prec=pr[1], ai_rec=rc[1], ai_f1=f1[1],
+               fpr=float(((pred == 1) & (y == 0)).sum() / max((y == 0).sum(), 1)))
+    if len(np.unique(y)) == 2:
+        out.update(roc_auc=roc_auc_score(y, p), pr_auc=average_precision_score(y, p))
+        fpr, tpr, _ = roc_curve(y, p); out['tpr_at_5fpr_oracle'] = float(np.interp(TARGET_FPR, fpr, tpr))
+    return out
+def bootstrap_ci(y, p, n=N_BOOT, seed=SEED):
+    rng = np.random.RandomState(seed); idx = np.arange(len(y)); f1s, aucs = [], []
+    for _ in range(n):
+        s = rng.choice(idx, len(idx), replace=True)
+        if len(np.unique(y[s])) < 2: continue
+        f1s.append(f1_score(y[s], (p[s] >= .5).astype(int), average='macro')); aucs.append(roc_auc_score(y[s], p[s]))
+    lo_f, hi_f = np.percentile(f1s, [2.5, 97.5]); lo_a, hi_a = np.percentile(aucs, [2.5, 97.5])
+    return dict(macro_f1_lo=lo_f, macro_f1_hi=hi_f, roc_auc_lo=lo_a, roc_auc_hi=hi_a)
+RESULTS, PRED = [], {}
+def record(fold, model, seed, test, prob, val, val_prob, para_prob, **extra):
+    y, p = test.label.values, np.asarray(prob)
+    row = dict(fold=fold, model=model, cond='raw', seed=seed, split='test', n_test=len(test), **evaluate(y, p), **bootstrap_ci(y, p), **extra)
+    thr = float(np.quantile(np.asarray(val_prob)[val.label.values == 0], 1 - TARGET_FPR)); m = evaluate(y, p, thr)
+    row.update(val_thr=thr, test_fpr_at_val_thr=m['fpr'], test_tpr_at_val_thr=m['ai_rec'], macro_f1_at_val_thr=m['macro_f1'])
+    RESULTS.append(row)
+    RESULTS.append(dict(fold=fold, model=model, cond='raw', seed=seed, split='paraphrase', n_test=len(para),
+                        **evaluate(para.label.values, np.asarray(para_prob)), **extra))
+    for split, d, pp in [('test', test, p), ('val', val, val_prob), ('paraphrase', para, para_prob)]:
+        PRED[(fold, model, 'raw', seed, split)] = pd.DataFrame({'y': d.label.values, 'prob': np.asarray(pp)}, index=d.index)
+    pd.DataFrame(RESULTS).to_csv(f'{OUT}/results_v4_proposed_{TAG}.csv', index=False); pd.to_pickle(PRED, f'{OUT}/pred_v4_proposed_{TAG}.pkl')
+    log(f'{model} seed {seed} {fold}: test macro-F1 {row["macro_f1"]:.3f} AUC {row["roc_auc"]:.3f} | paraphrase macro-F1 {RESULTS[-1]["macro_f1"]:.3f} AI caught {RESULTS[-1]["ai_rec"]:.3f}')
+FOLD_LIST = list(FOLD) if not SMOKE else ['Grok-4 Fast']
+# ================= job: BanglaBERT (our loop) =================
+if JOB == 'bert':
+    from transformers import AutoTokenizer, AutoModel, get_linear_schedule_with_warmup
+    from transformers.utils import logging as hl; hl.set_verbosity_error()
+    CK = 'csebuetnlp/banglabert'; DEV = 'cuda'
+    CFG = {'A': (False, False), 'B': (True, False), 'D': (True, True)}
+    NAME = {'A': 'BanglaBERT mean-pool CE (our loop)', 'B': 'BanglaBERT + hard cases', 'D': 'Proposed D (hard cases + contrastive)'}
+    class Enc(nn.Module):
+        def __init__(s):
+            super().__init__(); s.b = AutoModel.from_pretrained(CK); s.head = nn.Linear(s.b.config.hidden_size, 2)
+        def forward(s, ids, am):
+            h = s.b(input_ids=ids, attention_mask=am).last_hidden_state; m = am.unsqueeze(-1).float()
+            e = (h * m).sum(1) / m.sum(1).clamp(min=1); return e, s.head(e)
+    def supcon(z, y, t=0.1):
+        z = Fn.normalize(z.float(), dim=-1); sim = z @ z.T / t; nn_ = len(y); eye = torch.eye(nn_, dtype=torch.bool, device=z.device)
+        sim = sim.masked_fill(eye, -1e9); logp = sim - torch.logsumexp(sim, 1, keepdim=True)
+        pos = (y[:, None] == y[None, :]) & ~eye; cnt = pos.sum(1); ok = cnt > 0
+        if ok.sum() == 0: return z.sum() * 0
+        return (-(logp * pos).sum(1)[ok] / cnt[ok]).mean()
+    def embed(model, tok, texts, bs=64):
+        model.eval(); E, P = [], []
+        with torch.no_grad():
+            for i in range(0, len(texts), bs):
+                x = tok(texts[i:i + bs], truncation=True, max_length=256, padding=True, return_tensors='pt').to(DEV)
+                with torch.autocast('cuda', dtype=torch.float16): e, lg = model(x['input_ids'], x['attention_mask'])
+                E.append(Fn.normalize(e.float(), dim=-1).cpu()); P.append(torch.softmax(lg.float(), -1)[:, 1].cpu())
+        return torch.cat(E), torch.cat(P).numpy()
+    def knn_score(Eq, Edb, ydb, k=20, t=0.05):
+        out = []
+        for i in range(0, len(Eq), 2048):
+            v, ix = (Eq[i:i + 2048] @ Edb.T).topk(k, dim=1); w = torch.softmax(v / t, 1); out.append((w * ydb[ix].float()).sum(1))
+        return torch.cat(out).numpy()
+    def run(var, seed, fold):
+        tr, va, te = FOLD[fold]; use_aug, use_con = CFG[var]
+        train = with_aug(tr, fold) if use_aug else tr[['text', 'label', 'generator']].sample(frac=1, random_state=42)
+        if SMOKE: train = train.head(400)
+        torch.manual_seed(seed); np.random.seed(seed)
+        tok = AutoTokenizer.from_pretrained(CK); model = Enc().to(DEV)
+        gens = {g: i for i, g in enumerate(sorted(train.generator.unique()))}
+        Xt, Y, G = list(train.text), torch.tensor(train.label.values), torch.tensor(train.generator.map(gens).values)
+        BS, EP = 32, 3; steps = EP * math.ceil(len(Xt) / BS)
+        opt = torch.optim.AdamW(model.parameters(), lr=2e-5, weight_decay=0.01); sch = get_linear_schedule_with_warmup(opt, 100, steps)
+        scaler = torch.cuda.amp.GradScaler(); t0 = time.time(); model.train()
+        for ep in range(EP):
+            perm = torch.randperm(len(Xt))
+            for j in range(0, len(Xt), BS):
+                b = perm[j:j + BS]; x = tok([Xt[k] for k in b], truncation=True, max_length=256, padding=True, return_tensors='pt').to(DEV)
+                y, g = Y[b].to(DEV), G[b].to(DEV)
+                with torch.autocast('cuda', dtype=torch.float16): e, lg = model(x['input_ids'], x['attention_mask'])
+                loss = Fn.cross_entropy(lg.float(), y)
+                if use_con: loss = loss + 0.5 * supcon(e, g) + 0.5 * supcon(e, y)
+                opt.zero_grad(); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sch.step()
+            model.train()
+        secs = round(time.time() - t0)
+        Edb, _ = embed(model, tok, Xt)
+        sets = {}
+        for name, d in [('val', va), ('test', te), ('para', para)]: sets[name] = embed(model, tok, list(d.text))
+        extra = dict(n_train=len(train), train_secs=secs, trainable_pct=100.0, max_len=256)
+        record(fold, NAME[var], seed, te, sets['test'][1], va, sets['val'][1], sets['para'][1], **extra)
+        record(fold, NAME[var] + ' [kNN]', seed, te, knn_score(sets['test'][0], Edb, Y), va, knn_score(sets['val'][0], Edb, Y),
+               knn_score(sets['para'][0], Edb, Y), **extra)
+        del model; torch.cuda.empty_cache()
+    ORDER = [('D', 42), ('A', 42), ('B', 42), ('D', 43), ('D', 44), ('A', 43), ('A', 44), ('B', 43), ('B', 44)]
+    if len(sys.argv) > 3: ORDER = [(x[0], int(x[1:])) for x in sys.argv[3].split(',')]
+    if SMOKE: ORDER = [('D', 42)]
+    for var, seed in ORDER:
+        for fold in FOLD_LIST: run(var, seed, fold)
+# ================= job: char-CNN from scratch =================
+if JOB == 'cnn':
+    DEV = 'cuda' if torch.cuda.is_available() else 'cpu'; L = 1200
+    class CNN(nn.Module):
+        def __init__(s, V, E=64, C=128):
+            super().__init__(); s.emb = nn.Embedding(V, E, padding_idx=0)
+            s.convs = nn.ModuleList([nn.Conv1d(E, C, k, padding=k // 2) for k in (3, 5, 7)])
+            s.conv2 = nn.ModuleList([nn.Conv1d(C, C, 3, padding=1) for _ in range(3)])
+            s.drop = nn.Dropout(0.3); s.out = nn.Linear(6 * C, 2)
+        def forward(s, x):
+            m = (x > 0).unsqueeze(1).float(); h = s.emb(x).transpose(1, 2); feats = []
+            for c1, c2 in zip(s.convs, s.conv2):
+                z = Fn.relu(c2(Fn.max_pool1d(Fn.relu(c1(h)), 2))); mm = Fn.max_pool1d(m, 2)[:, :, :z.shape[2]]
+                feats += [(z * mm).sum(2) / mm.sum(2).clamp(min=1), (z - (1 - mm) * 1e4).max(2).values]
+            return s.out(s.drop(torch.cat(feats, 1)))
+    def encode(texts, vocab, train=False):
+        Xc = np.zeros((len(texts), L), dtype=np.int64)
+        for i, t in enumerate(texts):
+            t = str(t)
+            if train and len(t) > L: st = np.random.randint(0, len(t) - L + 1); t = t[st:st + L]
+            ids = [vocab.get(c, 1) for c in t[:L]]; Xc[i, :len(ids)] = ids
+        return torch.tensor(Xc)
+    def predict(model, texts, vocab, bs=256):
+        Xc = encode(list(texts), vocab); model.eval(); out = []
+        with torch.no_grad():
+            for i in range(0, len(Xc), bs): out.append(torch.softmax(model(Xc[i:i + bs].to(DEV)), 1)[:, 1].cpu())
+        return torch.cat(out).numpy()
+    def train_cnn(trt, y, vat, yva, epochs=1 if SMOKE else 6):
+        torch.manual_seed(42); np.random.seed(42)
+        cnt = pd.Series(list(''.join(trt))).value_counts(); vocab = {c: i + 2 for i, c in enumerate(cnt[cnt >= 5].index)}
+        model = CNN(len(vocab) + 2).to(DEV); opt = torch.optim.AdamW(model.parameters(), lr=2e-3, weight_decay=1e-4)
+        y = torch.tensor(np.asarray(y)); w = torch.tensor([len(y) / (2 * (y == 0).sum()), len(y) / (2 * (y == 1).sum())]).float().to(DEV)
+        best, state = -1, None
+        for ep in range(epochs):
+            model.train(); Xc = encode(trt, vocab, train=True); perm = torch.randperm(len(y))
+            for j in range(0, len(y), 64):
+                b = perm[j:j + 64]; loss = Fn.cross_entropy(model(Xc[b].to(DEV)), y[b].to(DEV), weight=w); opt.zero_grad(); loss.backward(); opt.step()
+            f1 = evaluate(np.asarray(yva), predict(model, vat, vocab))['macro_f1']      # best epoch on the fold's validation split
+            if f1 > best: best, state = f1, {k: v.detach().clone() for k, v in model.state_dict().items()}
+        model.load_state_dict(state); return model, vocab
+    for name, use_aug in [('Char-CNN from scratch (1 MB)', False), ('Char-CNN from scratch + hard cases', True)]:
+        for fold in FOLD_LIST:
+            tr, va, te = FOLD[fold]
+            d = with_aug(tr, fold) if use_aug else tr[['text', 'label']]
+            t0 = time.time(); model, vocab = train_cnn(list(d.text.astype(str)), d.label.values, list(va.text), va.label.values)
+            record(fold, name, 42, te, predict(model, te.text, vocab), va, predict(model, va.text, vocab), predict(model, para.text, vocab),
+                   n_train=len(d), train_secs=round(time.time() - t0), trainable_pct=100.0, max_len=L)
+log('DONE')

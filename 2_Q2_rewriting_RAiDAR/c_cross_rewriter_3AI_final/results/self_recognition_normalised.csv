@@ -1,0 +1,7 @@
+writer,own_ratio,other,other_ratio,gap,ci,n
+Gemini,0.98,DeepSeek,0.86,-0.12,"[-0.44, 0.14]",297
+Gemini,0.98,ChatGPT,0.56,-0.42,"[-0.74, -0.19]",297
+DeepSeek,0.27,Gemini,0.8,0.53,"[0.28, 0.87]",213
+DeepSeek,0.27,ChatGPT,0.45,0.17,"[0.01, 0.34]",213
+ChatGPT,0.19,Gemini,0.43,0.24,"[0.06, 0.55]",295
+ChatGPT,0.19,DeepSeek,0.12,-0.07,"[-0.14, -0.00]",295

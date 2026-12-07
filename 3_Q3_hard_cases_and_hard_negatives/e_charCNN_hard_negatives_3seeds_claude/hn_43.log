@@ -1,0 +1,33 @@
+[abl 0m] BUET normalizer applied
+[abl 0m] Gemini       train 6673 val 741 test 3000 same as Track A
+[abl 0m] ChatGPT      train 8989 val 997 test 2192 same as Track A
+[abl 0m] DeepSeek     train 10088 val 1120 test 972 same as Track A
+[abl 0m] Grok-4 Fast  train 10551 val 1171 test 458 same as Track A
+[abl 0m] Others       train 10333 val 1147 test 700 same as Track A
+[abl 0m] hard-case pairs mapped to v4: 2570 {'banglat5_para': 988, 'backtranslation': 983, 'gemini_para': 599}
+[abl 0m] hard-case pairs per fold and source: {'Gemini': {'backtranslation': 550, 'banglat5_para': 537}, 'ChatGPT': {'backtranslation': 639, 'banglat5_para': 593, 'gemini_para': 354}, 'DeepSeek': {'backtranslation': 714, 'banglat5_para': 692, 'gemini_para': 400}, 'Grok-4 Fast': {'backtranslation': 749, 'banglat5_para': 735, 'gemini_para': 432}, 'Others': {'backtranslation': 732, 'banglat5_para': 696, 'gemini_para': 423}}
+[abl 0m] equal-size cap for the source comparison: 354
+[abl 0m]   Gemini: + 1087 hard negatives (short human snippets)
+[abl 13m] CNN + hard cases + hard negatives seed 43 Gemini: test macro-F1 0.913 AUC 0.991 | paraphrase macro-F1 0.652 AI caught 0.598
+[abl 13m]   ChatGPT: + 1586 hard negatives (short human snippets)
+[abl 31m] CNN + hard cases + hard negatives seed 43 ChatGPT: test macro-F1 0.984 AUC 0.999 | paraphrase macro-F1 0.660 AI caught 0.693
+[abl 31m]   DeepSeek: + 1806 hard negatives (short human snippets)
+[abl 51m] CNN + hard cases + hard negatives seed 43 DeepSeek: test macro-F1 0.916 AUC 0.990 | paraphrase macro-F1 0.613 AI caught 0.618
+[abl 51m] stopping after 3 runs (MAXRUNS); rerun to continue
+[abl 0m] BUET normalizer applied
+[abl 1m] Gemini       train 6673 val 741 test 3000 same as Track A
+[abl 1m] ChatGPT      train 8989 val 997 test 2192 same as Track A
+[abl 1m] DeepSeek     train 10088 val 1120 test 972 same as Track A
+[abl 1m] Grok-4 Fast  train 10551 val 1171 test 458 same as Track A
+[abl 1m] Others       train 10333 val 1147 test 700 same as Track A
+[abl 1m] hard-case pairs mapped to v4: 2570 {'banglat5_para': 988, 'backtranslation': 983, 'gemini_para': 599}
+[abl 1m] hard-case pairs per fold and source: {'Gemini': {'backtranslation': 550, 'banglat5_para': 537}, 'ChatGPT': {'backtranslation': 639, 'banglat5_para': 593, 'gemini_para': 354}, 'DeepSeek': {'backtranslation': 714, 'banglat5_para': 692, 'gemini_para': 400}, 'Grok-4 Fast': {'backtranslation': 749, 'banglat5_para': 735, 'gemini_para': 432}, 'Others': {'backtranslation': 732, 'banglat5_para': 696, 'gemini_para': 423}}
+[abl 1m] equal-size cap for the source comparison: 354
+[abl 1m] skip CNN + hard cases + hard negatives Gemini (already done)
+[abl 1m] skip CNN + hard cases + hard negatives ChatGPT (already done)
+[abl 1m] skip CNN + hard cases + hard negatives DeepSeek (already done)
+[abl 1m]   Grok-4 Fast: + 1916 hard negatives (short human snippets)
+[abl 23m] CNN + hard cases + hard negatives seed 43 Grok-4 Fast: test macro-F1 0.989 AUC 0.999 | paraphrase macro-F1 0.632 AI caught 0.555
+[abl 23m]   Others: + 1851 hard negatives (short human snippets)
+[abl 44m] CNN + hard cases + hard negatives seed 43 Others: test macro-F1 0.967 AUC 0.996 | paraphrase macro-F1 0.672 AI caught 0.582
+[abl 44m] DONE

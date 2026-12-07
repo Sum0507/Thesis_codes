@@ -1,0 +1,16 @@
+model,cond,normal_test_F1,para_F1,para_AUC,para_caught,para_false_alarm,para_caught_at_5pct_FA
+BanglaBERT (full),Track A (plain),0.984,0.659,0.715,0.62,0.293,0.194
+BanglaBERT (full),raw+hard,0.979,0.748,0.86,0.924,0.427,0.398
+BanglaBERT (full),raw+hard+hn,0.976,0.797,0.856,0.829,0.237,0.352
+BanglaBERT (lora),Track A (plain),0.987,0.411,0.501,0.219,0.313,0.013
+BanglaBERT (lora),raw+hard,0.973,0.783,0.844,0.902,0.338,0.163
+BanglaBERT (lora),raw+hard+hn,0.972,0.813,0.867,0.84,0.214,0.266
+IndicBERT v2 (full),Track A (plain),0.981,0.599,0.662,0.502,0.283,0.125
+IndicBERT v2 (full),raw+hard,0.971,0.724,0.829,0.911,0.457,0.272
+IndicBERT v2 (full),raw+hard+hn,0.973,0.761,0.826,0.841,0.321,0.26
+MuRIL (full),Track A (plain),0.985,0.613,0.679,0.489,0.236,0.158
+MuRIL (full),raw+hard,0.975,0.7,0.853,0.951,0.533,0.368
+MuRIL (full),raw+hard+hn,0.973,0.756,0.837,0.875,0.364,0.34
+XLM-RoBERTa (full),Track A (plain),0.982,0.575,0.631,0.461,0.282,0.108
+XLM-RoBERTa (full),raw+hard,0.97,0.595,0.725,0.921,0.678,0.112
+XLM-RoBERTa (full),raw+hard+hn,0.971,0.656,0.746,0.878,0.55,0.133

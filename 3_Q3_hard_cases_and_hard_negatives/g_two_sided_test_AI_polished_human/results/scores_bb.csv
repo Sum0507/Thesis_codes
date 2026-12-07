@@ -1,0 +1,1143 @@
+id,type,model,cond,prob
+T001,human original,BanglaBERT (Track A),plain,0.9997875
+T001,"human, polished by Gemini",BanglaBERT (Track A),plain,0.99982005
+T001,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.99981755
+T001,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99982953
+T001,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.9998325
+T001,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99979335
+T002,human original,BanglaBERT (Track A),plain,0.99966383
+T002,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9996356
+T002,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9996464
+T002,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99979895
+T002,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.99978644
+T002,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9998087
+T003,human original,BanglaBERT (Track A),plain,0.0002715507
+T003,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00028344552
+T003,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00028667608
+T003,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00037915658
+T003,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00032434647
+T003,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.00026463592
+T004,human original,BanglaBERT (Track A),plain,0.0015388753
+T004,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0005272987
+T004,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0005250819
+T004,paraphrased by Gemini,BanglaBERT (Track A),plain,0.04177352
+T004,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.0016794747
+T004,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.0016712403
+T005,human original,BanglaBERT (Track A),plain,0.9996542
+T005,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9995161
+T005,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9997515
+T005,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9998379
+T005,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.99964654
+T005,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99982834
+T006,human original,BanglaBERT (Track A),plain,0.2829628
+T006,"human, polished by Gemini",BanglaBERT (Track A),plain,0.002666229
+T006,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.002666229
+T006,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9988852
+T006,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.0051941606
+T006,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9992557
+T007,human original,BanglaBERT (Track A),plain,0.00083487626
+T007,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0007908647
+T007,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0008175467
+T007,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00050972856
+T007,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.43861583
+T008,human original,BanglaBERT (Track A),plain,0.052020963
+T008,"human, polished by Gemini",BanglaBERT (Track A),plain,0.052020963
+T008,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.052020963
+T008,paraphrased by Gemini,BanglaBERT (Track A),plain,0.089431815
+T008,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.11854075
+T009,human original,BanglaBERT (Track A),plain,0.003192861
+T009,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0062724734
+T009,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0033049532
+T009,paraphrased by Gemini,BanglaBERT (Track A),plain,0.001511979
+T009,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.0015722894
+T010,human original,BanglaBERT (Track A),plain,0.9991968
+T010,"human, polished by Gemini",BanglaBERT (Track A),plain,0.99979335
+T010,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.99975663
+T010,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9997707
+T010,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9998504
+T011,human original,BanglaBERT (Track A),plain,0.9998215
+T011,"human, polished by Gemini",BanglaBERT (Track A),plain,0.99982387
+T011,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9998099
+T011,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9998481
+T011,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.9997009
+T011,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9998481
+T012,human original,BanglaBERT (Track A),plain,0.00014765447
+T012,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00014765447
+T012,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00014765447
+T012,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00022406188
+T012,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00014965206
+T012,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.0001391695
+T013,human original,BanglaBERT (Track A),plain,0.9976355
+T013,"human, polished by Gemini",BanglaBERT (Track A),plain,0.99851507
+T013,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9993211
+T013,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9997706
+T013,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.99971324
+T013,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99984753
+T014,human original,BanglaBERT (Track A),plain,0.00057060824
+T014,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00031403176
+T014,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00031403176
+T014,paraphrased by Gemini,BanglaBERT (Track A),plain,0.35171953
+T014,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.0013663371
+T015,human original,BanglaBERT (Track A),plain,0.99902415
+T015,"human, polished by Gemini",BanglaBERT (Track A),plain,0.42778757
+T015,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.99923205
+T015,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9998356
+T015,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.9997948
+T015,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99985707
+T016,human original,BanglaBERT (Track A),plain,0.0024813043
+T016,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0035561533
+T016,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0057566343
+T016,paraphrased by Gemini,BanglaBERT (Track A),plain,0.0029232928
+T016,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.0025223154
+T016,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.107034765
+T017,human original,BanglaBERT (Track A),plain,0.0007934852
+T017,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0009221494
+T017,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0014607336
+T017,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99950314
+T017,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.030134575
+T017,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9990019
+T018,human original,BanglaBERT (Track A),plain,0.00025815997
+T018,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00045805261
+T018,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00041330917
+T018,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99974304
+T018,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.63691854
+T019,human original,BanglaBERT (Track A),plain,0.9935855
+T019,"human, polished by Gemini",BanglaBERT (Track A),plain,0.99234444
+T019,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.99234444
+T019,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99934524
+T019,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.99307305
+T019,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9993243
+T020,human original,BanglaBERT (Track A),plain,0.0033315464
+T020,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00015562952
+T020,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00016924331
+T020,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00027531167
+T020,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00020123142
+T020,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.0002233122
+T021,human original,BanglaBERT (Track A),plain,0.00911024
+T021,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00911024
+T021,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00911024
+T021,paraphrased by Gemini,BanglaBERT (Track A),plain,0.019579118
+T021,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.0052763135
+T021,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9973705
+T022,human original,BanglaBERT (Track A),plain,0.00072306505
+T022,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00072306505
+T022,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0006873525
+T022,paraphrased by Gemini,BanglaBERT (Track A),plain,0.02481678
+T022,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.0008882953
+T022,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.00089220697
+T023,human original,BanglaBERT (Track A),plain,0.00015137673
+T023,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00015137673
+T023,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00015137673
+T023,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00016973155
+T023,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.00016788389
+T024,human original,BanglaBERT (Track A),plain,0.998092
+T024,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9974349
+T024,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9974349
+T024,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9412426
+T024,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.9988009
+T024,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99977046
+T025,human original,BanglaBERT (Track A),plain,0.9995034
+T025,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9989881
+T025,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.999728
+T025,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99768674
+T025,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.9997888
+T025,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9998596
+T026,human original,BanglaBERT (Track A),plain,0.00014637655
+T026,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00014624793
+T026,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00014624793
+T026,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00027334923
+T026,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.00019775705
+T027,human original,BanglaBERT (Track A),plain,0.99976546
+T027,"human, polished by Gemini",BanglaBERT (Track A),plain,0.99976546
+T027,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.99976546
+T027,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99979943
+T027,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.9997538
+T027,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99980336
+T028,human original,BanglaBERT (Track A),plain,0.97232527
+T028,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9767768
+T028,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9767768
+T028,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99959594
+T028,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.9995449
+T028,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9997328
+T029,human original,BanglaBERT (Track A),plain,0.9995128
+T029,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9995167
+T029,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9995167
+T029,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99982977
+T029,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9998497
+T030,human original,BanglaBERT (Track A),plain,0.00023209723
+T030,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00019842699
+T030,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00024022107
+T030,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00050749915
+T030,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.00021354112
+T031,human original,BanglaBERT (Track A),plain,0.93293
+T031,"human, polished by Gemini",BanglaBERT (Track A),plain,0.68918705
+T031,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00229776
+T031,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99966395
+T031,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.99792826
+T031,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.993004
+T032,human original,BanglaBERT (Track A),plain,0.72513175
+T032,"human, polished by Gemini",BanglaBERT (Track A),plain,0.7977271
+T032,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.72513175
+T032,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9987167
+T032,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.9979474
+T032,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.098661326
+T033,human original,BanglaBERT (Track A),plain,0.0013257344
+T033,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0012951093
+T033,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0013257344
+T033,paraphrased by Gemini,BanglaBERT (Track A),plain,0.86388075
+T033,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.07980798
+T033,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.003976201
+T034,human original,BanglaBERT (Track A),plain,0.94303274
+T034,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9992393
+T034,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.99181116
+T034,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99983335
+T034,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.9998449
+T034,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99976975
+T035,human original,BanglaBERT (Track A),plain,0.9998098
+T035,"human, polished by Gemini",BanglaBERT (Track A),plain,0.99981374
+T035,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.99979836
+T035,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99984634
+T035,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.9998167
+T035,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99978834
+T036,human original,BanglaBERT (Track A),plain,0.99982375
+T036,"human, polished by Gemini",BanglaBERT (Track A),plain,0.99983513
+T036,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9998222
+T036,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99986565
+T036,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.99984026
+T036,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9998598
+T037,human original,BanglaBERT (Track A),plain,0.07142356
+T037,"human, polished by Gemini",BanglaBERT (Track A),plain,0.11866916
+T037,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.07142356
+T037,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9997712
+T037,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99976546
+T038,human original,BanglaBERT (Track A),plain,0.00033500246
+T038,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00036295629
+T038,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00030318782
+T038,paraphrased by Gemini,BanglaBERT (Track A),plain,0.0003449459
+T038,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00029641966
+T038,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.92872125
+T039,human original,BanglaBERT (Track A),plain,0.00019340117
+T039,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00017923582
+T039,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00022806939
+T039,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00026045326
+T039,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00022658987
+T039,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.00019941098
+T040,human original,BanglaBERT (Track A),plain,0.0003464028
+T040,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0003464028
+T040,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0003464028
+T040,paraphrased by Gemini,BanglaBERT (Track A),plain,0.03362621
+T040,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9995572
+T041,human original,BanglaBERT (Track A),plain,0.00013325701
+T041,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00013187464
+T041,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00013187464
+T041,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00012749058
+T041,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00014058451
+T041,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9986027
+T042,human original,BanglaBERT (Track A),plain,0.00030207555
+T042,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00039476072
+T042,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00030207555
+T042,paraphrased by Gemini,BanglaBERT (Track A),plain,0.0042584934
+T042,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.9992305
+T042,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9573571
+T043,human original,BanglaBERT (Track A),plain,0.99972314
+T043,"human, polished by Gemini",BanglaBERT (Track A),plain,0.99947363
+T043,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.99972314
+T043,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9997739
+T043,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.999798
+T043,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9998536
+T044,human original,BanglaBERT (Track A),plain,0.00949096
+T044,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9991886
+T044,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00949096
+T044,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9997085
+T044,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.99157274
+T044,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9994497
+T045,human original,BanglaBERT (Track A),plain,0.99958986
+T045,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9991392
+T045,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.99958986
+T045,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9997116
+T045,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.999772
+T045,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99984074
+T046,human original,BanglaBERT (Track A),plain,0.0007259096
+T046,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00048049458
+T046,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00048004594
+T046,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00080491614
+T046,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.020568576
+T046,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.000751875
+T047,human original,BanglaBERT (Track A),plain,0.9997696
+T047,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9997675
+T047,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9997696
+T047,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99985623
+T047,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.9997595
+T047,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99986136
+T048,human original,BanglaBERT (Track A),plain,0.0157413
+T048,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0004191749
+T048,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0157413
+T048,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9985911
+T048,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99967754
+T049,human original,BanglaBERT (Track A),plain,0.99972934
+T049,"human, polished by Gemini",BanglaBERT (Track A),plain,0.99972934
+T049,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.99972934
+T049,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99978274
+T049,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.99973744
+T049,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9993413
+T050,human original,BanglaBERT (Track A),plain,0.00022962928
+T050,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00021682814
+T050,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00022962928
+T050,paraphrased by Gemini,BanglaBERT (Track A),plain,0.18198389
+T050,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00046135753
+T050,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99926907
+T051,human original,BanglaBERT (Track A),plain,0.0044500334
+T051,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0044500334
+T051,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0044500334
+T051,paraphrased by Gemini,BanglaBERT (Track A),plain,0.5345467
+T051,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.9944989
+T051,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.96031445
+T052,human original,BanglaBERT (Track A),plain,0.00071350863
+T052,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0007563503
+T052,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0007563503
+T052,paraphrased by Gemini,BanglaBERT (Track A),plain,0.0016050349
+T052,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00067688385
+T052,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.0014994665
+T053,human original,BanglaBERT (Track A),plain,0.004453611
+T053,"human, polished by Gemini",BanglaBERT (Track A),plain,0.008959133
+T053,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.004453611
+T053,paraphrased by Gemini,BanglaBERT (Track A),plain,0.019379327
+T053,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.0027360518
+T054,human original,BanglaBERT (Track A),plain,0.00057555205
+T054,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00034963302
+T054,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00034963302
+T054,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00035925853
+T054,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00066140515
+T054,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.0013872769
+T055,human original,BanglaBERT (Track A),plain,0.9426749
+T055,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9950104
+T055,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9950104
+T055,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9994153
+T055,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.99848735
+T055,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9997396
+T056,human original,BanglaBERT (Track A),plain,0.00020121396
+T056,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00020087199
+T056,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0001896818
+T056,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00032570775
+T056,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00024656855
+T056,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.020970983
+T057,human original,BanglaBERT (Track A),plain,0.0021238755
+T057,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0031207278
+T057,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0026872607
+T057,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9994709
+T057,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9992311
+T058,human original,BanglaBERT (Track A),plain,0.00014648603
+T058,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00014597081
+T058,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00014620357
+T058,paraphrased by Gemini,BanglaBERT (Track A),plain,0.0001476007
+T058,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.00015125061
+T059,human original,BanglaBERT (Track A),plain,0.0004596224
+T059,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0004596224
+T059,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0004596224
+T059,paraphrased by Gemini,BanglaBERT (Track A),plain,0.008838337
+T059,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.0038198086
+T059,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9991629
+T060,human original,BanglaBERT (Track A),plain,0.0002648288
+T060,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0005508111
+T060,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0005508111
+T060,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9995609
+T060,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.0017215434
+T060,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.00066381815
+T061,human original,BanglaBERT (Track A),plain,0.0002912609
+T061,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00022621405
+T061,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00027234203
+T061,paraphrased by Gemini,BanglaBERT (Track A),plain,0.0048741205
+T061,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.0012669016
+T061,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.00048059243
+T062,human original,BanglaBERT (Track A),plain,0.95861006
+T062,"human, polished by Gemini",BanglaBERT (Track A),plain,0.95861006
+T062,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9721327
+T062,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99972326
+T062,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.9983273
+T062,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9996568
+T063,human original,BanglaBERT (Track A),plain,0.0006473251
+T063,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00022059605
+T063,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.92954767
+T063,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99953914
+T063,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00093896285
+T063,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9997062
+T064,human original,BanglaBERT (Track A),plain,0.0004427725
+T064,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0001608219
+T064,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00056455977
+T064,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9997495
+T064,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.99957436
+T064,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9996306
+T065,human original,BanglaBERT (Track A),plain,0.00016001456
+T065,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00015138973
+T065,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00015532605
+T065,paraphrased by Gemini,BanglaBERT (Track A),plain,0.0010489464
+T065,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.0001642011
+T066,human original,BanglaBERT (Track A),plain,0.9998165
+T066,"human, polished by Gemini",BanglaBERT (Track A),plain,0.99963033
+T066,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9997296
+T066,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9997979
+T066,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99985385
+T067,human original,BanglaBERT (Track A),plain,0.99971956
+T067,"human, polished by Gemini",BanglaBERT (Track A),plain,0.99948186
+T067,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9997311
+T067,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99969673
+T067,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9998393
+T068,human original,BanglaBERT (Track A),plain,0.00022803049
+T068,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00025849047
+T068,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00026435577
+T068,paraphrased by Gemini,BanglaBERT (Track A),plain,0.45604476
+T068,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.0074345144
+T068,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99957186
+T069,human original,BanglaBERT (Track A),plain,0.00038076253
+T069,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00035849217
+T069,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00038076253
+T069,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00078220904
+T069,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00036684197
+T069,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.00064430555
+T070,human original,BanglaBERT (Track A),plain,0.045071065
+T070,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0068903365
+T070,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0068903365
+T070,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9997725
+T070,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.8525689
+T071,human original,BanglaBERT (Track A),plain,0.99978536
+T071,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9997532
+T071,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.999754
+T071,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9997845
+T071,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.99983644
+T071,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.999848
+T072,human original,BanglaBERT (Track A),plain,0.002783097
+T072,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00035611424
+T072,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.002783097
+T072,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9973482
+T072,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.009125232
+T072,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.12813556
+T073,human original,BanglaBERT (Track A),plain,0.9988825
+T073,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9885886
+T073,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.98954076
+T073,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9994406
+T073,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.99959594
+T073,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9997433
+T074,human original,BanglaBERT (Track A),plain,0.044251636
+T074,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0025252865
+T074,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0021507181
+T074,paraphrased by Gemini,BanglaBERT (Track A),plain,0.10748803
+T074,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.0007373221
+T074,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9996933
+T075,human original,BanglaBERT (Track A),plain,0.00028326828
+T075,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00019719049
+T075,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00026658917
+T075,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00020341767
+T075,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.005706148
+T075,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.999532
+T076,human original,BanglaBERT (Track A),plain,0.00028354608
+T076,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00028354608
+T076,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00028354608
+T076,paraphrased by Gemini,BanglaBERT (Track A),plain,0.0005008493
+T076,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00029505693
+T076,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.019168077
+T077,human original,BanglaBERT (Track A),plain,0.00021167375
+T077,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00021167375
+T077,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00021167375
+T077,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9883555
+T077,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.00021783914
+T078,human original,BanglaBERT (Track A),plain,0.0003058279
+T078,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00038650184
+T078,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00038515803
+T078,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99956745
+T078,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.0013023478
+T078,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99962723
+T079,human original,BanglaBERT (Track A),plain,0.00042668876
+T079,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0004336914
+T079,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0009427421
+T079,paraphrased by Gemini,BanglaBERT (Track A),plain,0.5538509
+T079,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.0005467896
+T079,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.002200357
+T080,human original,BanglaBERT (Track A),plain,0.0001577825
+T080,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00015365642
+T080,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00015377985
+T080,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00016065178
+T080,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.00018072267
+T081,human original,BanglaBERT (Track A),plain,0.0017065664
+T081,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0028370128
+T081,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0017065664
+T081,paraphrased by Gemini,BanglaBERT (Track A),plain,0.576546
+T081,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.8372266
+T081,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99912685
+T082,human original,BanglaBERT (Track A),plain,0.00014164145
+T082,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00014538808
+T082,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00015393828
+T082,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00013448963
+T082,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00016075996
+T082,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.006620496
+T083,human original,BanglaBERT (Track A),plain,0.00016889189
+T083,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00016889189
+T083,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00016889189
+T083,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00016577808
+T083,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9996494
+T084,human original,BanglaBERT (Track A),plain,0.00017929873
+T084,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00018154217
+T084,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00017113252
+T084,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00015324775
+T084,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.00038306473
+T085,human original,BanglaBERT (Track A),plain,0.9998055
+T085,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9994481
+T085,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9997913
+T085,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9998043
+T085,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.97980654
+T085,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.999617
+T086,human original,BanglaBERT (Track A),plain,0.0003176556
+T086,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0003176556
+T086,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00044331225
+T086,paraphrased by Gemini,BanglaBERT (Track A),plain,0.0020072171
+T086,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.004261633
+T087,human original,BanglaBERT (Track A),plain,0.9988029
+T087,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9990281
+T087,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9988029
+T087,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9664051
+T087,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9951644
+T088,human original,BanglaBERT (Track A),plain,0.954172
+T088,"human, polished by Gemini",BanglaBERT (Track A),plain,0.4391331
+T088,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.954172
+T088,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9963207
+T088,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9982632
+T089,human original,BanglaBERT (Track A),plain,0.00020845214
+T089,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00022471507
+T089,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00020845214
+T089,paraphrased by Gemini,BanglaBERT (Track A),plain,0.012179266
+T089,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.000261282
+T090,human original,BanglaBERT (Track A),plain,0.9987785
+T090,"human, polished by Gemini",BanglaBERT (Track A),plain,0.99932885
+T090,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9993486
+T090,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99950576
+T090,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.99939847
+T090,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99983263
+T091,human original,BanglaBERT (Track A),plain,0.012999929
+T091,"human, polished by Gemini",BanglaBERT (Track A),plain,0.012999929
+T091,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.012999929
+T091,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99287015
+T091,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.034930073
+T091,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.8278637
+T092,human original,BanglaBERT (Track A),plain,0.00063711655
+T092,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0010209482
+T092,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0010209482
+T092,paraphrased by Gemini,BanglaBERT (Track A),plain,0.0065530306
+T092,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00029530545
+T092,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.00097474473
+T093,human original,BanglaBERT (Track A),plain,0.00019852501
+T093,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00029335436
+T093,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00019852501
+T093,paraphrased by Gemini,BanglaBERT (Track A),plain,0.0004007668
+T093,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.0003298205
+T093,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.0008666372
+T094,human original,BanglaBERT (Track A),plain,0.99964046
+T094,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9996427
+T094,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9996427
+T094,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99975365
+T094,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.99981135
+T094,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99982184
+T095,human original,BanglaBERT (Track A),plain,0.0010631729
+T095,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0010631729
+T095,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0010631729
+T095,paraphrased by Gemini,BanglaBERT (Track A),plain,0.04916184
+T095,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.009308549
+T095,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.91167617
+T096,human original,BanglaBERT (Track A),plain,0.00019952889
+T096,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0002014516
+T096,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00019952889
+T096,paraphrased by Gemini,BanglaBERT (Track A),plain,0.0045501357
+T096,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99696213
+T097,human original,BanglaBERT (Track A),plain,0.0005473381
+T097,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0007806171
+T097,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00083309936
+T097,paraphrased by Gemini,BanglaBERT (Track A),plain,0.0017250174
+T097,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.0013950431
+T097,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.0005328547
+T098,human original,BanglaBERT (Track A),plain,0.56195694
+T098,"human, polished by Gemini",BanglaBERT (Track A),plain,0.3682451
+T098,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.56195694
+T098,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9997224
+T098,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.0036094666
+T098,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9996642
+T099,human original,BanglaBERT (Track A),plain,0.0005290227
+T099,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0007148352
+T099,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0011725255
+T099,paraphrased by Gemini,BanglaBERT (Track A),plain,0.39875785
+T099,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.0007104255
+T099,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9991824
+T100,human original,BanglaBERT (Track A),plain,0.0005036996
+T100,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0003951393
+T100,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0005980925
+T100,paraphrased by Gemini,BanglaBERT (Track A),plain,0.0006495462
+T100,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99862266
+T101,human original,BanglaBERT (Track A),plain,0.9995721
+T101,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9995721
+T101,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9995946
+T101,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9998462
+T101,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.9998301
+T101,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99985874
+T102,human original,BanglaBERT (Track A),plain,0.00018076453
+T102,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00016677247
+T102,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00018109595
+T102,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00018008568
+T102,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00017483032
+T102,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.00024657865
+T103,human original,BanglaBERT (Track A),plain,0.0015084156
+T103,"human, polished by Gemini",BanglaBERT (Track A),plain,0.010738257
+T103,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.010738257
+T103,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9997961
+T103,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.6772028
+T103,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99976355
+T104,human original,BanglaBERT (Track A),plain,0.99800736
+T104,"human, polished by Gemini",BanglaBERT (Track A),plain,0.99800736
+T104,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.99800736
+T104,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99876463
+T104,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.9823508
+T104,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9996697
+T105,human original,BanglaBERT (Track A),plain,0.045975946
+T105,"human, polished by Gemini",BanglaBERT (Track A),plain,0.4715629
+T105,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.031633236
+T105,paraphrased by Gemini,BanglaBERT (Track A),plain,0.94035584
+T105,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.94288176
+T105,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9968592
+T106,human original,BanglaBERT (Track A),plain,0.79130495
+T106,"human, polished by Gemini",BanglaBERT (Track A),plain,0.7522743
+T106,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.79130495
+T106,paraphrased by Gemini,BanglaBERT (Track A),plain,0.009239157
+T106,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.9551906
+T106,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.84549606
+T107,human original,BanglaBERT (Track A),plain,0.00013731155
+T107,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00013731155
+T107,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00013731155
+T107,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00014565424
+T107,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00014026393
+T107,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.00013716824
+T108,human original,BanglaBERT (Track A),plain,0.0002889748
+T108,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00019260288
+T108,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00026631352
+T108,paraphrased by Gemini,BanglaBERT (Track A),plain,0.51677984
+T108,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00026692284
+T108,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99933976
+T109,human original,BanglaBERT (Track A),plain,0.9945328
+T109,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9886934
+T109,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.99868625
+T109,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9997373
+T109,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.9994289
+T109,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9996542
+T110,human original,BanglaBERT (Track A),plain,0.021402383
+T110,"human, polished by Gemini",BanglaBERT (Track A),plain,0.47465783
+T110,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.47465783
+T110,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9977023
+T110,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.5572427
+T110,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99930847
+T111,human original,BanglaBERT (Track A),plain,0.99948454
+T111,"human, polished by Gemini",BanglaBERT (Track A),plain,0.999451
+T111,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9994167
+T111,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99980325
+T111,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.99982005
+T111,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99977237
+T112,human original,BanglaBERT (Track A),plain,0.898679
+T112,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9987332
+T112,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.898679
+T112,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9997923
+T112,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.95609003
+T112,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99969006
+T113,human original,BanglaBERT (Track A),plain,0.9997851
+T113,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9997851
+T113,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9997851
+T113,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9996019
+T113,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.9997662
+T113,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9997416
+T114,human original,BanglaBERT (Track A),plain,0.00014628838
+T114,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00014628838
+T114,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00014628838
+T114,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00020937121
+T114,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.00017059653
+T115,human original,BanglaBERT (Track A),plain,0.95067984
+T115,"human, polished by Gemini",BanglaBERT (Track A),plain,0.7541679
+T115,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.91552496
+T115,paraphrased by Gemini,BanglaBERT (Track A),plain,0.22730868
+T115,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.6308861
+T115,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.999308
+T116,human original,BanglaBERT (Track A),plain,0.9994394
+T116,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9996427
+T116,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9994394
+T116,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99967206
+T116,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.9995921
+T116,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9998343
+T117,human original,BanglaBERT (Track A),plain,0.001317137
+T117,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0011000261
+T117,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0011000261
+T117,paraphrased by Gemini,BanglaBERT (Track A),plain,0.0015056431
+T117,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.0015773021
+T117,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.0007818513
+T118,human original,BanglaBERT (Track A),plain,0.99877244
+T118,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9994282
+T118,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9995222
+T118,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99981135
+T118,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.9995591
+T118,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9998586
+T119,human original,BanglaBERT (Track A),plain,0.00027633805
+T119,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0002732763
+T119,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00032026257
+T119,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00022325155
+T119,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00036542237
+T119,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.00026943008
+T120,human original,BanglaBERT (Track A),plain,0.00028532717
+T120,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00028532717
+T120,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00028532717
+T120,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00023327928
+T120,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.0003551023
+T121,human original,BanglaBERT (Track A),plain,0.00021892962
+T121,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00021892962
+T121,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00021892962
+T121,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00029841674
+T121,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00031064902
+T121,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.00043634666
+T122,human original,BanglaBERT (Track A),plain,0.970617
+T122,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9600186
+T122,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9600186
+T122,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99967027
+T122,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.95960426
+T122,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99959844
+T123,human original,BanglaBERT (Track A),plain,0.036267802
+T123,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0062286374
+T123,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.022345314
+T123,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99978775
+T123,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.7961931
+T123,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9996505
+T124,human original,BanglaBERT (Track A),plain,0.00066254963
+T124,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0005710331
+T124,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0006202677
+T124,paraphrased by Gemini,BanglaBERT (Track A),plain,0.000506002
+T124,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.0008338331
+T125,human original,BanglaBERT (Track A),plain,0.0001547945
+T125,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00015310475
+T125,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00014947722
+T125,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00020585916
+T125,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00016171485
+T125,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.00018904172
+T126,human original,BanglaBERT (Track A),plain,0.9986211
+T126,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9986811
+T126,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9986211
+T126,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99941766
+T126,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.99942744
+T126,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9996656
+T127,human original,BanglaBERT (Track A),plain,0.00041710556
+T127,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00043809338
+T127,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0004413324
+T127,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9994404
+T127,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00065037754
+T127,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.0650663
+T128,human original,BanglaBERT (Track A),plain,0.00082104973
+T128,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00080412923
+T128,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0013621496
+T128,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99978226
+T128,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9996885
+T129,human original,BanglaBERT (Track A),plain,0.00021671923
+T129,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00021671923
+T129,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00021671923
+T129,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00032468152
+T129,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.00030868547
+T130,human original,BanglaBERT (Track A),plain,0.99972206
+T130,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9997384
+T130,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.99972206
+T130,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99975175
+T130,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9998062
+T131,human original,BanglaBERT (Track A),plain,0.00025156786
+T131,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00017228056
+T131,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00022413216
+T131,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00026248946
+T131,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.0005486183
+T131,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.00029521738
+T132,human original,BanglaBERT (Track A),plain,0.0002650114
+T132,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00025738456
+T132,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00022407513
+T132,paraphrased by Gemini,BanglaBERT (Track A),plain,0.0011434992
+T132,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.000684566
+T132,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.024408584
+T133,human original,BanglaBERT (Track A),plain,0.0075221774
+T133,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00071554293
+T133,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.012874094
+T133,paraphrased by Gemini,BanglaBERT (Track A),plain,0.0048311385
+T133,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.06805647
+T133,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9979771
+T134,human original,BanglaBERT (Track A),plain,0.00019351591
+T134,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00018909454
+T134,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0001980601
+T134,paraphrased by Gemini,BanglaBERT (Track A),plain,0.4347925
+T134,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00043972975
+T134,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.27104524
+T135,human original,BanglaBERT (Track A),plain,0.00037120984
+T135,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0003847367
+T135,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00037120984
+T135,paraphrased by Gemini,BanglaBERT (Track A),plain,0.005086958
+T135,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00044172574
+T135,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.00059858465
+T136,human original,BanglaBERT (Track A),plain,0.30027065
+T136,"human, polished by Gemini",BanglaBERT (Track A),plain,0.3217369
+T136,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.095502675
+T136,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99849856
+T136,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.99220145
+T136,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.97338176
+T137,human original,BanglaBERT (Track A),plain,0.00015403725
+T137,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00015211279
+T137,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00015403725
+T137,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00031451354
+T137,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00014793125
+T137,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.00018926627
+T138,human original,BanglaBERT (Track A),plain,0.77982074
+T138,"human, polished by Gemini",BanglaBERT (Track A),plain,0.008449997
+T138,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.25671247
+T138,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9989753
+T138,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.79996824
+T138,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9861696
+T139,human original,BanglaBERT (Track A),plain,0.9989679
+T139,"human, polished by Gemini",BanglaBERT (Track A),plain,0.99936026
+T139,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.99899787
+T139,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99981457
+T139,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9998361
+T140,human original,BanglaBERT (Track A),plain,0.0005566343
+T140,"human, polished by Gemini",BanglaBERT (Track A),plain,0.000260732
+T140,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0005347955
+T140,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9937598
+T140,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9918886
+T141,human original,BanglaBERT (Track A),plain,0.0013411548
+T141,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00063704245
+T141,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.005037452
+T141,paraphrased by Gemini,BanglaBERT (Track A),plain,0.91789526
+T141,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.044683706
+T141,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99973303
+T142,human original,BanglaBERT (Track A),plain,0.37568104
+T142,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9016936
+T142,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.7927231
+T142,paraphrased by Gemini,BanglaBERT (Track A),plain,0.6380429
+T142,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.91987836
+T142,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99592185
+T143,human original,BanglaBERT (Track A),plain,0.0013691918
+T143,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0015089946
+T143,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00087267807
+T143,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00038743994
+T143,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00024132965
+T143,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9990896
+T144,human original,BanglaBERT (Track A),plain,0.9994943
+T144,"human, polished by Gemini",BanglaBERT (Track A),plain,0.99932337
+T144,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9992895
+T144,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9995883
+T144,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.99962914
+T144,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9957854
+T145,human original,BanglaBERT (Track A),plain,0.0004235543
+T145,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00040771047
+T145,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0003995781
+T145,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99972504
+T145,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00031946664
+T145,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99947494
+T146,human original,BanglaBERT (Track A),plain,0.9461217
+T146,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0002125993
+T146,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9461217
+T146,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9995726
+T146,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.8389818
+T147,human original,BanglaBERT (Track A),plain,0.015935617
+T147,"human, polished by Gemini",BanglaBERT (Track A),plain,0.007841738
+T147,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0051763677
+T147,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99926645
+T147,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.99546367
+T147,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99979454
+T148,human original,BanglaBERT (Track A),plain,0.00036731668
+T148,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0002797129
+T148,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00043284718
+T148,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99974746
+T148,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.9980075
+T148,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.0026451983
+T149,human original,BanglaBERT (Track A),plain,0.0058996035
+T149,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0049533066
+T149,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0058996035
+T149,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99982315
+T149,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9998357
+T150,human original,BanglaBERT (Track A),plain,0.00016842326
+T150,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00016842326
+T150,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00016842326
+T150,paraphrased by Gemini,BanglaBERT (Track A),plain,0.0011459908
+T150,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00021269255
+T150,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.953942
+T151,human original,BanglaBERT (Track A),plain,0.9984425
+T151,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9984425
+T151,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9984425
+T151,paraphrased by Gemini,BanglaBERT (Track A),plain,0.999566
+T151,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.999726
+T151,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99977726
+T152,human original,BanglaBERT (Track A),plain,0.9995629
+T152,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9995629
+T152,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9995629
+T152,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9996481
+T152,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9995353
+T153,human original,BanglaBERT (Track A),plain,0.00023575046
+T153,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00023575046
+T153,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00023575046
+T153,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00051748945
+T153,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.000182945
+T154,human original,BanglaBERT (Track A),plain,0.0026072701
+T154,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0026265036
+T154,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0026072701
+T154,paraphrased by Gemini,BanglaBERT (Track A),plain,0.02526303
+T154,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9976509
+T155,human original,BanglaBERT (Track A),plain,0.99240816
+T155,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9985929
+T155,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9985929
+T155,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9987608
+T155,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99912864
+T156,human original,BanglaBERT (Track A),plain,0.00014435413
+T156,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00016026438
+T156,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00015371357
+T156,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00014651453
+T156,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.00013714576
+T157,human original,BanglaBERT (Track A),plain,0.00049984636
+T157,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00049984636
+T157,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00049984636
+T157,paraphrased by Gemini,BanglaBERT (Track A),plain,0.007719187
+T157,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.0021023282
+T158,human original,BanglaBERT (Track A),plain,0.00061490375
+T158,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00025220428
+T158,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00045431763
+T158,paraphrased by Gemini,BanglaBERT (Track A),plain,0.0010230556
+T158,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.13418071
+T159,human original,BanglaBERT (Track A),plain,0.9992311
+T159,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9992311
+T159,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9992311
+T159,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99919754
+T159,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.0001983362
+T160,human original,BanglaBERT (Track A),plain,0.00019713935
+T160,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00019462229
+T160,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00019713935
+T160,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00059167005
+T160,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9996555
+T161,human original,BanglaBERT (Track A),plain,0.9995654
+T161,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9996828
+T161,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.99961627
+T161,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99985015
+T161,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.99979025
+T161,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9998466
+T162,human original,BanglaBERT (Track A),plain,0.0003403221
+T162,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00021762845
+T162,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00035398372
+T162,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9900809
+T162,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.002508034
+T162,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.057720304
+T163,human original,BanglaBERT (Track A),plain,0.27873477
+T163,"human, polished by Gemini",BanglaBERT (Track A),plain,0.019780304
+T163,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.40618405
+T163,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99463695
+T163,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.0023010087
+T163,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9997247
+T164,human original,BanglaBERT (Track A),plain,0.9774993
+T164,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0006220606
+T164,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9985275
+T164,paraphrased by Gemini,BanglaBERT (Track A),plain,0.48625404
+T164,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.0011604988
+T164,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99973637
+T165,human original,BanglaBERT (Track A),plain,0.00035242955
+T165,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0003664655
+T165,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00035242955
+T165,paraphrased by Gemini,BanglaBERT (Track A),plain,0.0011117466
+T165,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.0005346358
+T165,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.0031323766
+T166,human original,BanglaBERT (Track A),plain,0.00038711098
+T166,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00017301476
+T166,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00024887302
+T166,paraphrased by Gemini,BanglaBERT (Track A),plain,0.0004603939
+T166,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00044872603
+T166,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9977483
+T167,human original,BanglaBERT (Track A),plain,0.60395145
+T167,"human, polished by Gemini",BanglaBERT (Track A),plain,0.99134606
+T167,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.99580526
+T167,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99985945
+T167,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.986759
+T167,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9998235
+T168,human original,BanglaBERT (Track A),plain,0.0006559338
+T168,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00027515658
+T168,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0006532058
+T168,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9996829
+T168,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00034375783
+T168,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99953794
+T169,human original,BanglaBERT (Track A),plain,0.002087702
+T169,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00043078986
+T169,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0015740411
+T169,paraphrased by Gemini,BanglaBERT (Track A),plain,0.998489
+T169,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.0017566644
+T169,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9934788
+T170,human original,BanglaBERT (Track A),plain,0.0002044377
+T170,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00021388999
+T170,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0002044377
+T170,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00029159265
+T170,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00020810998
+T170,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9992423
+T171,human original,BanglaBERT (Track A),plain,0.9917503
+T171,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9917503
+T171,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9917503
+T171,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9996191
+T171,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.9994293
+T171,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99977416
+T172,human original,BanglaBERT (Track A),plain,0.999845
+T172,"human, polished by Gemini",BanglaBERT (Track A),plain,0.99984145
+T172,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.99984145
+T172,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9998312
+T172,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.999848
+T172,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99984837
+T173,human original,BanglaBERT (Track A),plain,0.0007679735
+T173,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0006788413
+T173,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00072720647
+T173,paraphrased by Gemini,BanglaBERT (Track A),plain,0.87268496
+T173,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.004130824
+T173,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.95888525
+T174,human original,BanglaBERT (Track A),plain,0.00014016754
+T174,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00013912414
+T174,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00013912414
+T174,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00015366977
+T174,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00014578456
+T174,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.00016544898
+T175,human original,BanglaBERT (Track A),plain,0.9997713
+T175,"human, polished by Gemini",BanglaBERT (Track A),plain,0.99974734
+T175,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9997713
+T175,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99976605
+T175,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.9997008
+T175,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99986196
+T176,human original,BanglaBERT (Track A),plain,0.9884598
+T176,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0027218563
+T176,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.23580772
+T176,paraphrased by Gemini,BanglaBERT (Track A),plain,0.0014015378
+T176,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99253196
+T177,human original,BanglaBERT (Track A),plain,0.001293265
+T177,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00072452606
+T177,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0009761787
+T177,paraphrased by Gemini,BanglaBERT (Track A),plain,0.93396217
+T177,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9992022
+T178,human original,BanglaBERT (Track A),plain,0.00054692983
+T178,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00024116678
+T178,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00054692983
+T178,paraphrased by Gemini,BanglaBERT (Track A),plain,0.0026074923
+T178,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9994641
+T179,human original,BanglaBERT (Track A),plain,0.0003354566
+T179,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00023419656
+T179,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00033938832
+T179,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00035280667
+T179,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.030605325
+T180,human original,BanglaBERT (Track A),plain,0.055960063
+T180,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0031010457
+T180,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.021598177
+T180,paraphrased by Gemini,BanglaBERT (Track A),plain,0.0044738515
+T180,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.9995735
+T180,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9464478
+T181,human original,BanglaBERT (Track A),plain,0.9998368
+T181,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9998425
+T181,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9998425
+T181,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9998561
+T181,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.99985504
+T181,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9998565
+T182,human original,BanglaBERT (Track A),plain,0.00023167406
+T182,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00023687746
+T182,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00023423943
+T182,paraphrased by Gemini,BanglaBERT (Track A),plain,0.0026094948
+T182,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00017089085
+T182,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.0007705744
+T183,human original,BanglaBERT (Track A),plain,0.99934536
+T183,"human, polished by Gemini",BanglaBERT (Track A),plain,0.99907863
+T183,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.99953103
+T183,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9997553
+T183,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.9995357
+T183,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99982244
+T184,human original,BanglaBERT (Track A),plain,0.9998016
+T184,"human, polished by Gemini",BanglaBERT (Track A),plain,0.9996729
+T184,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9998122
+T184,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9998073
+T184,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.99981385
+T184,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9998516
+T185,human original,BanglaBERT (Track A),plain,0.00022578871
+T185,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00016167309
+T185,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00022578871
+T185,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9998148
+T185,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00017610958
+T185,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.6273987
+T186,human original,BanglaBERT (Track A),plain,0.7987321
+T186,"human, polished by Gemini",BanglaBERT (Track A),plain,0.28029153
+T186,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.7987321
+T186,paraphrased by Gemini,BanglaBERT (Track A),plain,0.98862165
+T186,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.9963056
+T186,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9973953
+T187,human original,BanglaBERT (Track A),plain,0.0022776122
+T187,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00034544332
+T187,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0022776122
+T187,paraphrased by Gemini,BanglaBERT (Track A),plain,0.01376949
+T187,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.07707287
+T188,human original,BanglaBERT (Track A),plain,0.00014972586
+T188,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00015001652
+T188,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00014972586
+T188,paraphrased by Gemini,BanglaBERT (Track A),plain,0.0001551962
+T188,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.00014292367
+T189,human original,BanglaBERT (Track A),plain,0.02883031
+T189,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00031982316
+T189,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00041135607
+T189,paraphrased by Gemini,BanglaBERT (Track A),plain,0.001177851
+T189,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00019779456
+T189,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9996476
+T190,human original,BanglaBERT (Track A),plain,0.0017991618
+T190,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0011348268
+T190,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0014991773
+T190,paraphrased by Gemini,BanglaBERT (Track A),plain,0.0015393156
+T190,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.011793788
+T191,human original,BanglaBERT (Track A),plain,0.0006160223
+T191,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0006544873
+T191,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0006160223
+T191,paraphrased by Gemini,BanglaBERT (Track A),plain,0.022216756
+T191,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00039017797
+T191,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.00056213874
+T192,human original,BanglaBERT (Track A),plain,0.99963355
+T192,"human, polished by Gemini",BanglaBERT (Track A),plain,0.6265618
+T192,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9996612
+T192,paraphrased by Gemini,BanglaBERT (Track A),plain,0.94660276
+T192,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.1806057
+T192,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9997124
+T193,human original,BanglaBERT (Track A),plain,0.018521147
+T193,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00911024
+T193,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00911024
+T193,paraphrased by Gemini,BanglaBERT (Track A),plain,0.008238775
+T193,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.008222163
+T193,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.25128275
+T194,human original,BanglaBERT (Track A),plain,0.0002607392
+T194,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00039878822
+T194,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00037995263
+T194,paraphrased by Gemini,BanglaBERT (Track A),plain,0.87821025
+T194,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00025258548
+T194,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.999764
+T195,human original,BanglaBERT (Track A),plain,0.0021872874
+T195,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0005796341
+T195,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00030856306
+T195,paraphrased by Gemini,BanglaBERT (Track A),plain,0.000492397
+T195,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.00032533842
+T195,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99753356
+T196,human original,BanglaBERT (Track A),plain,0.99185735
+T196,"human, polished by Gemini",BanglaBERT (Track A),plain,0.000665007
+T196,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.9889191
+T196,paraphrased by Gemini,BanglaBERT (Track A),plain,0.9705566
+T196,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.98262227
+T196,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99981064
+T197,human original,BanglaBERT (Track A),plain,0.00072410115
+T197,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0015675923
+T197,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.0011858937
+T197,paraphrased by Gemini,BanglaBERT (Track A),plain,0.87618494
+T197,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.0006058288
+T197,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.9996124
+T198,human original,BanglaBERT (Track A),plain,0.30621767
+T198,"human, polished by Gemini",BanglaBERT (Track A),plain,0.30621767
+T198,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.30621767
+T198,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99931467
+T198,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99959654
+T199,human original,BanglaBERT (Track A),plain,0.00057737844
+T199,"human, polished by Gemini",BanglaBERT (Track A),plain,0.0007477336
+T199,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00057737844
+T199,paraphrased by Gemini,BanglaBERT (Track A),plain,0.99976
+T199,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.99963903
+T200,human original,BanglaBERT (Track A),plain,0.00014401179
+T200,"human, polished by Gemini",BanglaBERT (Track A),plain,0.00014401179
+T200,"human, polished by DeepSeek",BanglaBERT (Track A),plain,0.00014401179
+T200,paraphrased by Gemini,BanglaBERT (Track A),plain,0.00082728406
+T200,paraphrased by DeepSeek,BanglaBERT (Track A),plain,0.0001498304
+T200,ChatGPT paraphrase (dataset),BanglaBERT (Track A),plain,0.00035115393

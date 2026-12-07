@@ -1,0 +1,23 @@
+[cnn 0m] BUET normalizer applied
+[cnn 0m] Gemini       train 6673 val 741 test 3000 same as Track A
+[cnn 0m] ChatGPT      train 8989 val 997 test 2192 same as Track A
+[cnn 0m] DeepSeek     train 10088 val 1120 test 972 same as Track A
+[cnn 0m] Grok-4 Fast  train 10551 val 1171 test 458 same as Track A
+[cnn 0m] Others       train 10333 val 1147 test 700 same as Track A
+[cnn 0m] hard-case pairs mapped to v4: 2570 {'banglat5_para': 988, 'backtranslation': 983, 'gemini_para': 599}
+[cnn 6m] Char-CNN from scratch (1 MB) seed 44 Gemini: test macro-F1 0.968 AUC 0.996 | paraphrase macro-F1 0.554 AI caught 0.613
+[cnn 12m] Char-CNN from scratch (1 MB) seed 44 ChatGPT: test macro-F1 0.983 AUC 0.998 | paraphrase macro-F1 0.545 AI caught 0.382
+[cnn 20m] Char-CNN from scratch (1 MB) seed 44 DeepSeek: test macro-F1 0.885 AUC 0.985 | paraphrase macro-F1 0.519 AI caught 0.324
+[cnn 28m] Char-CNN from scratch (1 MB) seed 44 Grok-4 Fast: test macro-F1 0.974 AUC 0.999 | paraphrase macro-F1 0.551 AI caught 0.388
+[cnn 35m] Char-CNN from scratch (1 MB) seed 44 Others: test macro-F1 0.976 AUC 0.996 | paraphrase macro-F1 0.548 AI caught 0.388
+[cnn 35m]   Gemini: + 1087 hard-case pairs
+[cnn 42m] Char-CNN from scratch + hard cases seed 44 Gemini: test macro-F1 0.924 AUC 0.986 | paraphrase macro-F1 0.650 AI caught 0.740
+[cnn 42m]   ChatGPT: + 1586 hard-case pairs
+[cnn 50m] Char-CNN from scratch + hard cases seed 44 ChatGPT: test macro-F1 0.982 AUC 1.000 | paraphrase macro-F1 0.649 AI caught 0.837
+[cnn 50m]   DeepSeek: + 1806 hard-case pairs
+[cnn 60m] Char-CNN from scratch + hard cases seed 44 DeepSeek: test macro-F1 0.952 AUC 0.995 | paraphrase macro-F1 0.604 AI caught 0.815
+[cnn 60m]   Grok-4 Fast: + 1916 hard-case pairs
+[cnn 70m] Char-CNN from scratch + hard cases seed 44 Grok-4 Fast: test macro-F1 0.980 AUC 0.998 | paraphrase macro-F1 0.677 AI caught 0.750
+[cnn 70m]   Others: + 1851 hard-case pairs
+[cnn 80m] Char-CNN from scratch + hard cases seed 44 Others: test macro-F1 0.969 AUC 0.996 | paraphrase macro-F1 0.617 AI caught 0.783
+[cnn 80m] DONE

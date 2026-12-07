@@ -1,0 +1,9 @@
+source_file,0 raw | AI,0 raw | human,0 raw | no label,1 labels fixed | AI,1 labels fixed | human,2 filters | AI,2 filters | human,3 dedup | AI,3 dedup | human
+AI_news_dataset.xlsx,936,0,4,940,0,937,0,927,0
+Bangla_AI_HUMAN_Text_For_Classification.xlsx,3000,2999,0,2999,3000,2817,2994,2817,2994
+Dataset_gemini_2.pdf,401,0,0,401,0,401,0,399,0
+Dataset_gemini_ELT.pdf,188,0,0,188,0,188,0,188,0
+ai_dataset_cleaned.csv,1281,0,2,1283,0,1283,0,1275,0
+bangladesh_gemini_clean.xlsx,1199,0,0,1199,0,1199,0,1101,0
+data_v2.csv (Prothom Alo),0,3949,0,0,3949,0,2479,0,2479
+merge_dataset_V2_1.csv,3320,3322,0,3320,3322,1056,904,1038,896
